@@ -135,6 +135,14 @@ Maintenance coverage, service hours, response targets, and software charges are 
 
 A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
 
+## 06 · How we check the work
+
+Known answers first, a person on anything unclear.
+
+We test each system against examples from your own work where the right answer is already known, before it touches anything live. Independent checks have to agree before a result is accepted. Anything they disagree on, and anything risky, goes to a person on your team to decide. We write down what was checked and what was changed.
+
+[Read the research →](/research.md)
+
 ## Bring one stuck process.
 
 The first discovery call is free.

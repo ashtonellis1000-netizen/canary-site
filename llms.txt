@@ -14,6 +14,7 @@ Canary was founded by Ashton Ellis. The path is three steps: Train (a team works
 - [Insights · N.01 · Draft](/insights/start-with-the-problem.md): Turn a recurring headache into a focused problem you can investigate, scope and test.
 - [Insights · N.02 · Draft](/insights/does-it-need-ai.md): The difference between moving information and interpreting it.
 - [Insights · N.03 · Draft](/insights/inquiry-to-next-step.md): What a lead follow-up workflow does—and where the person comes in.
+- [Research · Checking AI work with golden data](/research.md): A technical white paper on verifying AI-assisted data transfer: independent checks, a golden dataset, an error budget, Type I vs Type II errors, and a cost-per-record framework. Working draft; parameters illustrative, not measured.
 - [Contact](/contact.md): Start a conversation with Canary. The first discovery call is free.
 - [Full site text](/llms-full.txt): every page in one file.
 

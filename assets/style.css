@@ -271,3 +271,35 @@ section{position:relative}
 /* Services cards: one starting price */
 .cs dd.anchor{font-size:clamp(30px,2.6vw,40px);letter-spacing:-.04em;line-height:1.1}
 .cell .svc-more{margin:0 0 4px}
+/* ---- research / white paper ---- */
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin:44px 0 0;padding-top:24px;border-top:1px solid var(--line);max-width:980px}
+.meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.meta dd{margin:0;font-size:16px;color:var(--ink)}
+.paper .sec-head{margin-bottom:96px}
+.pbody{max-width:78ch}
+.pbody p{color:var(--ink);font-size:18px;line-height:1.6;margin:0 0 22px}
+.pbody em{font-style:italic}
+.pbody code{font-family:var(--mono);font-size:.84em;background:rgba(237,237,232,.07);padding:2px 6px}
+.pbody .note{font-size:14px;color:var(--mute);border-left:1px solid var(--line2);padding-left:16px}
+.pbody .mute{color:var(--mute);font-size:13px}
+.plist{margin:0 0 26px;padding-left:22px;font-size:18px;line-height:1.55}
+.plist li{margin:0 0 14px;padding-left:6px}
+.fig{margin:40px 0 44px}
+.fig .dg{display:block;width:100%;max-width:620px;height:auto;margin:0 auto;overflow:visible}
+.fig figcaption{max-width:620px;margin:20px auto 0;color:var(--mute);font-size:14px;line-height:1.5}
+.fig figcaption .label{color:var(--ink);margin-right:8px}
+.dg .b{fill:#0a0a0a;stroke:#4a4a46;stroke-width:1}
+.dg .b.hi{stroke:#EDEDE8;stroke-width:1.4}
+.dg .l{stroke:#86867f;stroke-width:1.2;fill:none}
+.dg text{font-family:var(--sans);font-size:14px}
+.dg .t{fill:#EDEDE8}
+.dg .m{fill:#86867f;font-size:12.5px}
+.dg .k{fill:#86867f;font-family:var(--mono);font-size:11px;letter-spacing:.12em}
+.dg .p{fill:#86867f;font-size:22px}
+.tbl{overflow-x:auto;margin:8px 0 26px;border:1px solid var(--line)}
+.tbl table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px;line-height:1.45}
+.tbl th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:400;text-align:left}
+.tbl th,.tbl td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+@media (max-width:900px){.meta{grid-template-columns:1fr}.pbody p,.plist{font-size:17px}.paper .sec-head{margin-bottom:64px}}
+.paper .sec-head>*{min-width:0}

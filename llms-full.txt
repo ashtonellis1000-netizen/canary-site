@@ -1,0 +1,435 @@
+# Canary — full site text
+
+---
+
+Source: /index.md
+
+Train · Build · Run
+
+# Train your team for the tools of tomorrow.
+
+A workshop on your team's real work. Then Canary works inside your team to build and run the system. A person reviews every result.
+
+## Train. Build. Run. Canary works inside your team.
+
+Start here
+
+### Train
+
+A workshop on work your team already does. Up to 10 people.
+
+Price: $3,000 · $4,000 for 11–20
+
+### Build
+
+Forward-deployed: we work inside your team to build one workflow. A person on your team reviews the result.
+
+Price: From $3,000 · fixed quote
+
+### Run
+
+We keep it running and review results each month.
+
+Price: $350/month · 3 months with a build
+
+Prices are published starting prices. See every price
+
+## Quoting, follow-up, and scheduling. Each one stops for a person.
+
+W.01
+
+### Quote draft
+
+- Site visit: On the draft
+- Materials: Listed, not priced
+- Labor: Listed, not priced
+- Total: Needs a person
+
+Example. Scope and price stay unconfirmed until someone reviews them.
+
+W.02
+
+### Lead follow-up
+
+- Inquiry: Kept in full
+- Draft: Prepared
+- Route: Sales review
+- Status: Awaiting a person
+
+Example. The draft is not sent to the customer.
+
+W.03
+
+### Scheduling hold
+
+- Request: Tuesday, 10:00
+- Calendar: Not checked
+- Hold: For the reviewer
+- Status: Time not confirmed
+
+Example. A person checks the calendar before a time is offered.
+
+## The system prepares the work. A person approves it.
+
+A person approves the draft before any reply, price, or appointment. The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow.
+
+One founder. One path: train, build, run.
+
+## Bring one stuck process.
+
+Tell us what keeps getting repeated. The first discovery call is free.
+
+---
+
+Source: /services.md
+
+Services · How it works
+
+# Train first. Then build. Then run.
+
+Canary works inside your team, not from the outside. The proposal names who builds, reviews, and supports the work.
+
+## Train. Build. Run. The workshop is the front door.
+
+S.01 · Train · $3,000
+
+### Train the team
+
+Best for a team practicing on work it already does.
+
+- Workshop: Up to 10 people
+- 11–20 people: $4,000
+- AI use policy: $750
+- More: See pricing
+
+S.02 · Build · From $3,000
+
+### Build a system
+
+Best for a workflow that needs a fixed quote.
+
+- How: Inside your team
+- Discovery call: Free
+- Quote: Fixed, after scope
+- Software & usage: Billed separately
+
+S.03 · Run · $350/month
+
+### Keep it running
+
+Best for monthly care after a build.
+
+- Care: First 3 months incl.
+- Operate: $1,000/month
+- Canary Operator: $3,000–4,000/mo
+- Software & usage: Separate
+
+## Only if AI helps the work.
+
+The answer might be a clearer process, an interface, connected tools, or an AI step. Canary chooses after understanding the job. The difference is between moving information and interpreting it.
+
+## Four steps, each with an output.
+
+### Understand
+
+Free discovery call. You describe the problem, its effect, and what should work better.
+
+Output: A fit review
+
+### Design
+
+Agree the deliverables, the responsibilities, and a fixed quote. A written review is there when you need a plan first.
+
+Output: A scoped plan
+
+### Build
+
+Test the agreed work with your team, including unusual cases and a step that fails.
+
+Output: A checked pilot
+
+### Improve
+
+Each month, review results and support. Then continue, adjust, or stop.
+
+Output: An outcome review
+
+## Named owners, written tests, a real handover.
+
+### A named delivery owner
+
+Scope, specialist availability, and required access are confirmed before the build is committed.
+
+### A technical review
+
+A reviewer checks the work against the agreed tests, including failed steps and approval boundaries. Your team approves the release.
+
+### A usable handover
+
+Use business-owned accounts where the platform permits. The scope names the operating notes, access, and recovery instructions to deliver.
+
+### An agreed support plan
+
+Maintenance coverage, service hours, response targets, and software charges are confirmed in writing.
+
+A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
+
+## Bring one stuck process.
+
+The first discovery call is free.
+
+---
+
+Source: /pricing.md
+
+Services and prices
+
+# Start with the workshop. Then build. Then run.
+
+Published starting prices. A fixed quote follows the scope.
+
+T.01 · Train · Start here
+
+### Train the team
+
+$3,000
+
+Best for a team practicing on work it already does.
+
+- Up to 10 people. $4,000 for 11–20.
+- Optional AI use policy, $750.
+- Starts with a free discovery call.
+
+T.02 · Build
+
+### Build a system
+
+From $3,000
+
+Best for a workflow that needs a fixed quote.
+
+- Forward-deployed: Canary works inside your team to build it.
+- Free discovery call, then a fixed quote.
+- Software subscriptions and usage are billed separately.
+
+T.03 · Run
+
+### Keep it running
+
+$350/month
+
+Best for monthly care after a build.
+
+- First 3 months included with a build.
+- Fuller plans: Operate, $1,000/month. Canary Operator, $3,000–4,000/month, an embedded retainer.
+- Software and usage are separate.
+
+Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · AI Review, $500 (credited toward builds of $3,000 or more) · Founding pilot, $2,000 (3 slots) · Manufacturer training, $10,000–12,000.
+
+Software subscriptions and usage are billed separately.
+
+## Every price, and the questions before the first call.
+
+### What does “inside your team” mean?
+
+Forward-deployed means Canary works alongside your people, in your tools and on your real work, instead of building elsewhere and handing it over. The written scope names who does what, who reviews the result, and how your team takes over.
+
+### Where should I start?
+
+Bring one specific problem. The first discovery call is free. A clear engagement can be quoted after that call. The $500 AI Review is for a written diagnosis when you want a plan before a build.
+
+### Do I need the $500 review first?
+
+No. A clear engagement can move from the free call to a fixed quote. The review fee can be credited toward a build of $3,000 or more. It does not apply to software, usage, or monthly support.
+
+### Do I need to be technical?
+
+No. The written scope names who handles implementation, who reviews the result, and how your team takes over.
+
+### What if a step fails?
+
+The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow. Support hours and response arrangements are agreed in writing.
+
+### Will it need AI?
+
+Only if AI helps the work. The answer might be a clearer process, an interface, connected tools, or an AI step. Canary chooses after understanding the job.
+
+### What about healthcare practices?
+
+For healthcare practices, Canary starts with work that keeps patient data out of AI tools unless a HIPAA BAA-covered stack is in place.
+
+### Train the team (workshop), $3,000
+
+Up to 10 people · $4,000 for 11–20. A team workshop with a published price. Add an AI use policy for $750 when the team needs written rules for how AI is used.
+
+### Build a system, From $3,000
+
+Scoped project fee. Connected workflows, custom logic, or a broader system. The agreed scope determines the fixed quote.
+
+### Keep it running (Care), $350/month
+
+First 3 months included with a build. Ongoing care for an agreed system. The first 3 months are included with a build. Software and usage are separate.
+
+### Canary Operator, $3,000–4,000/month
+
+Forward-deployed, embedded retainer. An embedded operator retainer for teams that want Canary inside the work, not only on call.
+
+### Operate, $1,000/month
+
+A fuller operating rhythm. A monthly operating engagement when the system needs more attention than Care.
+
+### AI Quick-Start, About $1,200
+
+Remote · 90 minutes. A short remote session for a smaller team that wants a practical start on one real task.
+
+### AI Review, $500
+
+Credited toward builds of $3,000 or more. A written diagnosis and plan when the problem needs more than the free call. The fee is credited toward one build of $3,000 or more. It does not apply to software, usage, or monthly support.
+
+### Founding pilot, $2,000
+
+3 slots. Three founding pilots at $2,000, in exchange for feedback and permission to write up the results as a case study.
+
+### PWQ Manufacturer Training Program, $10,000–12,000
+
+Maryland manufacturers may qualify. Maryland manufacturers may qualify for Partnership for Workforce Quality reimbursement of up to 50% after delivery. That requires a $10,000 minimum project and 10 or more full-time employees. The employer applies through a Maryland Commerce regional representative. Eligibility is decided by Maryland Commerce and reimbursement is not guaranteed.
+
+### How a build is checked
+
+Canary leads discovery, design, and coordination. The proposal names who builds, reviews, and supports the work.
+
+A named delivery owner Scope, specialist availability, and required access are confirmed before the build is committed.
+
+A technical review A reviewer checks the work against the agreed tests, including failed steps and approval boundaries. Your team approves the release.
+
+A usable handover Use business-owned accounts where the platform permits. The scope names the operating notes, access, and recovery instructions to deliver.
+
+An agreed support plan Maintenance coverage, service hours, response targets, and software charges are confirmed in writing.
+
+A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
+
+## Bring one stuck process.
+
+The first discovery call is free.
+
+---
+
+Source: /about.md
+
+About Canary
+
+# One thing, done well.
+
+Canary trains teams, then works inside them to build and run business systems. A person on your team reviews every result.
+
+## Ashton Ellis
+
+Founder, Business Systems & Strategy
+
+Ashton Ellis majors in finance and minors in marketing at Towson University. He built internal AI systems at the marketing firm where he started as an intern and still works. There, he saw teams turn complex work for companies with annual revenues in the tens of millions into projects they could plan, deliver, and test.
+
+He founded Canary so a wider range of businesses could use that approach. He starts by finding where work gets stuck, then designs the fix around how the business already operates.
+
+## Bring one stuck process.
+
+The first discovery call is free.
+
+---
+
+Source: /insights.md
+
+Insights
+
+# Notes on the work. Problems, rules, and one example.
+
+Titles and summaries are from the current draft site. Each article page shows its cover and summary; full text is in draft.
+
+N.01 · Draft
+
+### Start with the problem. Then choose the build.
+
+Turn a recurring headache into a focused problem you can investigate, scope and test.
+
+N.02 · Draft
+
+### Does this workflow actually need AI?
+
+The difference between moving information and interpreting it.
+
+N.03 · Draft
+
+### From a new inquiry to a clear next step.
+
+What a lead follow-up workflow does—and where the person comes in.
+
+N.04 · Empty
+
+### Placeholder — next note
+
+Slot reserved. No content yet.
+
+N.05 · Empty
+
+### Placeholder — founding pilot write-up
+
+Published only after a pilot finishes and the client agrees.
+
+---
+
+Source: /insights/start-with-the-problem.md
+
+Insights · N.01 · Draft
+
+# Start with the problem. Then choose the build.
+
+Turn a recurring headache into a focused problem you can investigate, scope and test.
+
+Draft
+
+The full article is in draft. This page shows the cover and summary only.
+
+← All insights
+
+---
+
+Source: /insights/does-it-need-ai.md
+
+Insights · N.02 · Draft
+
+# Does this workflow actually need AI?
+
+The difference between moving information and interpreting it.
+
+Draft
+
+The full article is in draft. This page shows the cover and summary only.
+
+← All insights
+
+---
+
+Source: /insights/inquiry-to-next-step.md
+
+Insights · N.03 · Draft
+
+# From a new inquiry to a clear next step.
+
+What a lead follow-up workflow does—and where the person comes in.
+
+Draft
+
+The full article is in draft. This page shows the cover and summary only.
+
+← All insights
+
+---
+
+Source: /contact.md
+
+Contact
+
+# Start a conversation.
+
+The first discovery call is free. Sending this form does not book a time or charge you.
+
+Contact form: name, industry, email, phone (optional), business name (optional), service to discuss, and the problem to solve. In this preview the form is not connected to an inbox.

@@ -1,0 +1,33 @@
+# Canary
+
+> Canary trains your team on its real work, then works inside the team to build and run the system. Workshops from $3,000. Builds from $3,000. Care $350 a month. Free discovery call.
+
+Canary was founded by Ashton Ellis. The path is three steps: Train (a team workshop), Build (a forward-deployed build of one workflow, meaning Canary works inside your team), Run (monthly care). A person on your team reviews every result. Prices below are published starting prices. Do not invent clients, results, or certifications.
+
+## Pages
+
+- [Train · Build · Run](/index.md): Canary trains your team on its real work, then works inside the team to build and run the system. Workshops from $3,000.
+- [Services · How it works](/services.md): Train the team, build the system with them, keep it running. How Canary works inside your team.
+- [Services and prices](/pricing.md): Published starting prices. Team workshop $3,000. Builds from $3,000. Care $350 a month.
+- [About Canary](/about.md): Canary is founded by Ashton Ellis. Train the team, build the system with them, keep it running.
+- [Insights](/insights.md): Notes on problems, rules, and one follow-up example.
+- [Insights · N.01 · Draft](/insights/start-with-the-problem.md): Turn a recurring headache into a focused problem you can investigate, scope and test.
+- [Insights · N.02 · Draft](/insights/does-it-need-ai.md): The difference between moving information and interpreting it.
+- [Insights · N.03 · Draft](/insights/inquiry-to-next-step.md): What a lead follow-up workflow does—and where the person comes in.
+- [Contact](/contact.md): Start a conversation with Canary. The first discovery call is free.
+- [Full site text](/llms-full.txt): every page in one file.
+
+## Prices
+
+- Train the team (team workshop): $3,000. Up to 10 people · $4,000 for 11–20. AI use policy: $750.
+- Build a system: From $3,000. Forward-deployed, scoped project fee. Fixed quote after the free discovery call.
+- Keep it running (Care): $350/month. First 3 months included with a build.
+- Operate: $1,000/month. Canary Operator: $3,000–4,000/month, an embedded retainer.
+- AI Quick-Start: About $1,200. Remote · 90 minutes.
+- AI Review: $500. Credited toward builds of $3,000 or more.
+- Founding pilot: $2,000. 3 slots, in exchange for feedback and permission to write up the results as a case study.
+- Manufacturer training (PWQ Manufacturer Training Program): $10,000–12,000. Maryland manufacturers may qualify. Eligibility is decided by Maryland Commerce and reimbursement is not guaranteed.
+
+Software subscriptions and usage are billed separately.
+
+For healthcare practices, Canary starts with work that keeps patient data out of AI tools unless a HIPAA BAA-covered stack is in place.

@@ -1,0 +1,74 @@
+Train · Build · Run
+
+# Train your team for the tools of tomorrow.
+
+A workshop on your team's real work. Then Canary works inside your team to build and run the system. A person reviews every result.
+
+## Train. Build. Run. Canary works inside your team.
+
+Start here
+
+### Train
+
+A workshop on work your team already does. Up to 10 people.
+
+Price: $3,000 · $4,000 for 11–20
+
+### Build
+
+Forward-deployed: we work inside your team to build one workflow. A person on your team reviews the result.
+
+Price: From $3,000 · fixed quote
+
+### Run
+
+We keep it running and review results each month.
+
+Price: $350/month · 3 months with a build
+
+Prices are published starting prices. See every price
+
+## Quoting, follow-up, and scheduling. Each one stops for a person.
+
+W.01
+
+### Quote draft
+
+- Site visit: On the draft
+- Materials: Listed, not priced
+- Labor: Listed, not priced
+- Total: Needs a person
+
+Example. Scope and price stay unconfirmed until someone reviews them.
+
+W.02
+
+### Lead follow-up
+
+- Inquiry: Kept in full
+- Draft: Prepared
+- Route: Sales review
+- Status: Awaiting a person
+
+Example. The draft is not sent to the customer.
+
+W.03
+
+### Scheduling hold
+
+- Request: Tuesday, 10:00
+- Calendar: Not checked
+- Hold: For the reviewer
+- Status: Time not confirmed
+
+Example. A person checks the calendar before a time is offered.
+
+## The system prepares the work. A person approves it.
+
+A person approves the draft before any reply, price, or appointment. The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow.
+
+One founder. One path: train, build, run.
+
+## Bring one stuck process.
+
+Tell us what keeps getting repeated. The first discovery call is free.

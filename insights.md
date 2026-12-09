@@ -2,7 +2,7 @@ Insights
 
 # Notes on the work. Problems, rules, and one example.
 
-Titles and summaries are from the current draft site. Each article page shows its cover and summary; full text is in draft.
+Interviews and field notes on how teams use AI in their daily work.
 
 N.01 · Draft
 
@@ -22,13 +22,49 @@ N.03 · Draft
 
 What a lead follow-up workflow does—and where the person comes in.
 
-N.04 · Empty
+N.04 · AI training
+
+### AI training for businesses: how Canary’s workshops work
+
+Practical AI training for Baltimore and Towson businesses: a tailored three-hour team workshop, briefing and written readiness summary, $3,000 for up to 10 people.
+
+N.05 · AI training
+
+### The Company Behind ChatGPT Is Funding AI Workshops for Small Businesses
+
+What OpenAI’s investment in hands-on training can teach Baltimore and Towson teams about choosing a task worth practicing.
+
+N.06 · Field guide
+
+### How to turn a sales call into a campaign brief
+
+Download an editable campaign brief template and use a six-field prompt to turn sales notes into a brief your design and video teams can review.
+
+N.07 · Build notes
+
+### From a QR contact card to a sales follow-up
+
+How I connected a digital contact card to a sales team’s call list, so a prospect could ask for a follow-up while the conversation was fresh.
+
+N.08 · Interview
+
+### How a reseller checks an AI-generated sales quote
+
+Inside the steps between a partner’s price list and the quote a salesperson approves.
+
+N.09 · Interview
+
+### What a Baltimore agency learned about AI adoption
+
+Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+
+N.10 · Empty
 
 ### Placeholder — next note
 
 Slot reserved. No content yet.
 
-N.05 · Empty
+N.11 · Empty
 
 ### Placeholder — founding pilot write-up
 

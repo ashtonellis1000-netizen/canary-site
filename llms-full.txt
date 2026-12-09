@@ -342,7 +342,7 @@ Insights
 
 # Notes on the work. Problems, rules, and one example.
 
-Titles and summaries are from the current draft site. Each article page shows its cover and summary; full text is in draft.
+Interviews and field notes on how teams use AI in their daily work.
 
 N.01 · Draft
 
@@ -362,13 +362,49 @@ N.03 · Draft
 
 What a lead follow-up workflow does—and where the person comes in.
 
-N.04 · Empty
+N.04 · AI training
+
+### AI training for businesses: how Canary’s workshops work
+
+Practical AI training for Baltimore and Towson businesses: a tailored three-hour team workshop, briefing and written readiness summary, $3,000 for up to 10 people.
+
+N.05 · AI training
+
+### The Company Behind ChatGPT Is Funding AI Workshops for Small Businesses
+
+What OpenAI’s investment in hands-on training can teach Baltimore and Towson teams about choosing a task worth practicing.
+
+N.06 · Field guide
+
+### How to turn a sales call into a campaign brief
+
+Download an editable campaign brief template and use a six-field prompt to turn sales notes into a brief your design and video teams can review.
+
+N.07 · Build notes
+
+### From a QR contact card to a sales follow-up
+
+How I connected a digital contact card to a sales team’s call list, so a prospect could ask for a follow-up while the conversation was fresh.
+
+N.08 · Interview
+
+### How a reseller checks an AI-generated sales quote
+
+Inside the steps between a partner’s price list and the quote a salesperson approves.
+
+N.09 · Interview
+
+### What a Baltimore agency learned about AI adoption
+
+Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+
+N.10 · Empty
 
 ### Placeholder — next note
 
 Slot reserved. No content yet.
 
-N.05 · Empty
+N.11 · Empty
 
 ### Placeholder — founding pilot write-up
 
@@ -419,6 +455,296 @@ What a lead follow-up workflow does—and where the person comes in.
 Draft
 
 The full article is in draft. This page shows the cover and summary only.
+
+← All insights
+
+---
+
+Source: /insights/canary-ai-team-workshop.md
+
+Insights · N.04 · AI training
+
+# AI training for businesses: how Canary’s workshops work
+
+Practical AI training for Baltimore and Towson businesses: a tailored three-hour team workshop, briefing and written readiness summary, $3,000 for up to 10 people.
+
+By Ashton Ellis · 3 min read
+
+Published 2026-11-17
+
+A team may have access to AI and still be unsure where to use it, what information to share or how to judge an answer. Canary offers practical AI training for small and midsize businesses in Baltimore and Towson. Our AI Team Workshop gives a team time to learn the basics, practise relevant tasks and decide which improvements deserve attention next.
+
+## An AI course or a workshop for your team?
+
+If you are looking for AI courses for your business, first consider what your employees need to practise. A self-paced course can introduce general concepts. A tailored team workshop gives people time to ask questions and work through examples connected to their roles.
+
+Canary’s workshop is a guided training session shaped around your team’s work. We agree the delivery format and arrangements before booking. It suits a team that wants a shared starting point for using AI and a clearer view of what to improve next.
+
+## Start with a 30-minute briefing
+
+Before the workshop, we meet with the owner or team lead to understand what the business does, which tools people use and what you want the team to get out of the session. We also ask about current AI experience and any restrictions on the information used in training.
+
+Together, we agree the audience, agenda and two work examples. That gives the workshop a clear focus and lets us prepare material that fits the people in the room.
+
+## Spend three hours learning and practising
+
+The session covers what AI can help with, where it can make mistakes and how to choose an approach for an everyday business task. We work through examples relevant to your team, explain how to give useful instructions and practise reviewing the result.
+
+The agenda combines explanations, demonstrations, guided exercises and questions. Employees work with approved tools and sample or suitably anonymized information. The aim is for people to leave with a better understanding and reusable materials for the tasks covered.
+
+## Receive a written readiness summary
+
+After the session, we summarize the gaps and opportunities identified through the briefing and workshop. We look at the participating team’s skills, current tools, information and processes, then outline up to three prioritized next steps.
+
+Each recommendation explains what could improve, what would need to be in place and what deserves further investigation. The summary helps you decide where to focus. A larger implementation gets its own requirements review, scope and quote.
+
+## Agree one scope and one price
+
+The workshop costs $3,000 for one team of up to 10 people. The fee includes the 30-minute briefing, tailored preparation around two work examples, the three-hour session, the training materials and a one-page readiness summary.
+
+Different departments can share the session. Larger groups, separate classes, additional locations or specialist training receive a separate quote. We confirm the agenda, date and scope before booking. A $1,500 booking payment reserves the workshop and $1,500 is due on delivery. Software licenses, custom development and ongoing implementation are agreed separately.
+
+## Decide what comes next
+
+Your team keeps the materials and readiness summary. You can apply the recommendations internally, ask for further training or discuss a workflow build with Canary.
+
+The next conversation should follow what your team learned and which change would be useful. A clear starting point might be better instructions for a recurring task, more consistent information or a small connection between tools.
+
+← All insights
+
+---
+
+Source: /insights/openai-small-business-ai-workshops.md
+
+Insights · N.05 · AI training
+
+# The Company Behind ChatGPT Is Funding AI Workshops for Small Businesses
+
+What OpenAI’s investment in hands-on training can teach Baltimore and Towson teams about choosing a task worth practicing.
+
+By Ashton Ellis · 2 min read
+
+Published 2026-11-25
+
+OpenAI built ChatGPT. Now it’s paying local partners to sit down with small-business owners, work on a task the owner chooses, and host a workshop in their community each month. What caught my attention about its OpenWorks program is that teaching is part of the paid work. Someone stays long enough for the owner or an employee to try the task themselves.
+
+## What changed at a Fargo sign shop
+
+Take Jen Robertson, who designs and produces signs at Sign Badgers in Fargo, North Dakota. Part of her week went to tracking inventory and comparing vendor prices. An OpenWorks partner showed her how to use ChatGPT and Codex to track stock and flag price changes. Robertson told OpenAI the changes save her two to five hours a week. That’s time she can spend making signs.
+
+Robertson already knew the materials, the vendors, and what a price change meant for a job. That matters when you teach someone to use AI. A tool can compare two prices in seconds. The person who buys the material knows to ask whether one vendor quoted by the sheet and the other by the box.
+
+[OpenAI’s OpenWorks program and Sign Badgers profile](https://openai.com/openworks/)
+
+## Bring a real task to the workshop
+
+That’s why I’m building Canary’s AI team workshops around the work people already do in Baltimore and Towson. Say your sales team turns site-visit notes into customer emails. Bring an anonymized set of notes and the email an experienced rep actually sent. Have the team use AI to draft a reply, then compare the two. Did the draft promise a Friday installation when the notes only said to check Friday availability?
+
+The rep who catches that mistake has something worth teaching the room. Give everyone a second set of notes and see whether they catch it on their own. That’s what I’d want a business owner to see after three hours with Canary. Employees should be able to repeat the task on their own and recognize when the tool gets it wrong.
+
+At your next staff meeting, ask “What did someone on this team have to check three times last week?” Bring that example to a workshop. The person who did the checking should have a seat at the table.
+
+← All insights
+
+---
+
+Source: /insights/agency-campaign-brief-handoff.md
+
+Insights · N.06 · Field guide
+
+# How to turn a sales call into a campaign brief
+
+Download an editable campaign brief template and use a six-field prompt to turn sales notes into a brief your design and video teams can review.
+
+By Canary · 3 min read
+
+Published 2026-11-22
+
+Imagine a client approves “three short videos for launch.” Sales hears a commitment. The designer needs to know which graphics to prepare. The producer needs to know whether three videos means three separate shoots or three edits of the same footage. Everyone heard the same words. Only one person was on the call.
+
+## Where the sales notes stop
+
+Adobe’s creative brief worksheet starts with the objective and the audience. For a production team, the next question is what those answers commit anyone to making. “Reach first-time buyers” tells a designer who the work is for. “Deliver three vertical edits from one shoot” tells a producer what to schedule.
+
+Choose a project where production had to go back to sales with a question. Pull out the approved proposal, the call notes and the first version of the brief. Ask the person who did the work which missing answer held them up. That is what the new brief needs to capture.
+
+[Adobe’s guide to creative requests and briefs (PDF)](https://business.adobe.com/content/dam/dx/us/en/resources/guides/the-complete-guide-to-request-management/the-complete-guide-to-request-management.pdf)
+
+## Campaign brief template and AI prompt
+
+Use a past example your team has permission to share. Remove client identifiers and use a tool your company approves. Microsoft’s Copilot guidance asks writers to specify the task, the source material and the result they expect. Here, the call notes capture what people discussed, while the signed scope tells you what the agency agreed to deliver.
+
+> Draft a production brief with six fields. Give me the campaign goal and audience, the deliverables and formats, the source assets, the deadlines, the person who approves the work, and the open questions. For each commitment, quote the supporting line from the scope or notes. Mark anything missing as “needs confirmation.” Flag any conflict between what was discussed and what was approved.
+
+[Download the editable campaign brief template (Word)](https://canary-ai-automations-ashton.ashtonellis1000.chatgpt.site/resources/canary-campaign-brief-template.docx)
+
+[Microsoft’s guide to writing a Copilot prompt](https://support.microsoft.com/en-us/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot)
+
+## Give sales, design and video a different job
+
+Sales checks each promise against the approved scope. Design checks whether the sizes, placements and brand files are clear enough to start. Video checks the footage, shoot requirements and edit list. In the three-video example, the account lead has one concrete question for the client before anyone books a shoot.
+
+Once the team agrees on the brief, put each deliverable on the project board with an owner, a due date and a link to the approved brief. If your team uses monday.com, try a small CSV import to an existing board and map the columns. A person should still decide who owns an item and whether a date is firm.
+
+[monday.com’s guide to importing a spreadsheet into a board](https://support.monday.com/hc/en-us/articles/360000219209-Import-files-from-Excel)
+
+## Where the same idea travels
+
+At an IT reseller, the handoff might be a vendor price sheet becoming a customer quote. A reviewer checks item numbers, quantities and prices before sales sends it. At a commercial contractor, site-visit notes might become an estimate. The estimator needs the measurements, exclusions and decisions the owner still owes. Each team can build its own short list by asking the person receiving the work what they had to chase last time.
+
+[How a reseller checks an AI-generated sales quote](../how-a-reseller-checks-ai-generated-quotes/index.html)
+
+## Check the next three campaigns
+
+On each campaign, record how long the draft and review took together, how many questions production sent back, and when the team had enough information to start. Compare those figures with three similar past campaigns. If the draft takes five fewer minutes but a producer still has to track down the approver, change the brief before investing in an integration.
+
+← All insights
+
+---
+
+Source: /insights/building-an-ai-assistant-for-agency-inquiries.md
+
+Insights · N.07 · Build notes
+
+# From a QR contact card to a sales follow-up
+
+How I connected a digital contact card to a sales team’s call list, so a prospect could ask for a follow-up while the conversation was fresh.
+
+By Ashton Ellis · 1 min read
+
+Published 2026-11-22
+
+I built a digital contact card for in-person introductions. Someone scanning the card could save a number and get back to talking. If they wanted a follow-up, they could ask for one on the spot and tell the team what they wanted to discuss.
+
+## Sharing a contact from a phone
+
+I made a wallet pass with a QR code and a mobile contact page. Visitors could save the contact details, call, text or send an email. Someone who already knew what they needed could go straight to requesting a call.
+
+## Giving the team a reason to call
+
+Some people have a question before they’re ready to reach out. I added an optional AI assistant that could explain the services on offer. If someone decided to request a call, they could review a short recap of that conversation in the inquiry form and send it along.
+
+## Where the request lands
+
+Submitting the request created a lead in the CRM and put it on the sales team’s call list. Someone who simply saved the contact details could reach out on their own time.
+
+The part I’d repeat in another business is connecting those two moments. At the first meeting, exchanging details should take seconds. Later, the person making the call should be able to see what the prospect wanted to talk about.
+
+← All insights
+
+---
+
+Source: /insights/how-a-reseller-checks-ai-generated-quotes.md
+
+Insights · N.08 · Interview
+
+# How a reseller checks an AI-generated sales quote
+
+Inside the steps between a partner’s price list and the quote a salesperson approves.
+
+Written by Canary · 3 min read
+
+Featuring Jack Rissling and Ashton Ellis
+
+Published 2026-11-21
+
+An IT reseller can receive product information from hundreds of technology partners. Before a salesperson can send a quote, someone has to get the right items, prices and quantities into the reseller’s own system. Jack Rissling asked his supervisor how their firm uses AI for that work and how a salesperson knows when to trust the draft.
+
+## Why the firm started with quotes
+
+AI helps move partner data into the reseller’s system and format it for the sales team. That saves people from re-entering the same details. The firm also wants to keep everyone involved aware of upcoming renewals.
+
+The supervisor saw a commercial reason to do this. An easier buying experience through the firm’s portal could give customers a reason to choose the reseller again. Handling more quotes with fewer people was a secondary motivation.
+
+## What gets checked before approval
+
+The team uses checksums and compares four details against the partner’s source data. Do the totals match? Are the prices the same? Are the same items present, in the same quantities? A second AI model reviews the draft, and a person makes the final decision.
+
+Imagine a quote for ten units of the wrong product at the right price. The total still adds up. That is why Canary’s founder, Ashton Ellis, would ask to see the original line items alongside the draft before approving it.
+
+## What the investment buys
+
+The firm already used Microsoft’s suite. Its supervisor estimated that extra licenses cost $10,000–$20,000 a year and described the incremental AI usage cost as low. He expects a seven-figure return. The interview did not establish the period, how the firm defines return, or how much it has realized.
+
+## What the team is trying next
+
+The supervisor said his team made more progress on one service line in six weeks with AI than in three years of trying to maintain fixed rules. He also described trials that failed cheaply enough to teach the team where AI fit.
+
+One new project helps employees look up internal documentation. The supervisor hopes that in a year or two it can carry out some of the work employees look up today. That is a goal for the tool. Its current use is finding information.
+
+## What Ashton would measure
+
+Ashton would ask how many minutes a salesperson spends preparing and checking a quote, and how often a price, item or quantity needs correcting. To test the customer argument, he would also track how many quotes turn into orders and how many renewals customers complete through the portal. Those numbers would show whether a faster draft changed what happened after it reached the customer.
+
+## About this interview
+
+Jack Rissling interviewed his supervisor. Ashton Ellis contributed the example and proposed measures. The workflow, costs and expectations are his supervisor’s account.
+
+← All insights
+
+---
+
+Source: /insights/conrad-brake-lets-tap-in-ai-adoption.md
+
+Insights · N.09 · Interview
+
+# What a Baltimore agency learned about AI adoption
+
+Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+
+Written by Canary · 4 min read
+
+Featuring Conrad Brake of Let’s Tap In and Ashton Ellis · Interviewed November 16, 2026
+
+Published 2026-11-17
+
+**Conrad Brake** · Co-founder, [Let’s Tap In](https://www.letsalltapin.com/)
+
+Conrad Brake, co-founder of Baltimore-area marketing agency Let’s Tap In, described a gap between having access to AI and knowing how to use it well at work. Our conversation shifted my attention toward the people using the tools, the tasks they repeat and the support they need to make a change stick.
+
+## Help the team use what it already has
+
+Conrad described colleagues using AI to research prospects, prepare proposals and build landing pages. He reported faster proposal preparation and stronger material for client conversations. But he also noticed that staff could be comfortable with chat while missing useful features, model choices or ways to organize a repeatable task.
+
+His recommendation was practical, department-by-department guidance using the platforms a company already pays for. A session built around an actual proposal or reporting task gives the team something it can use in the next working week. It also makes it easier to see where a custom build would help.
+
+## Measure what the team can do better
+
+When I asked about reducing staffing costs, Conrad focused on expanding what his existing team could accomplish. Faster preparation could give someone more time for prospects, better research or more attention to the client.
+
+That changes what a useful project should measure. Time saved is one input. The quality of the work, the number of tasks completed, correction time and how the freed capacity is used also matter. A faster draft still needs someone who understands the client and can check the result.
+
+## Improve the information before connecting the tools
+
+Conrad described using AI to explore bookkeeping information after his bookkeepers had organized it. The sequence matters. Useful analysis depends on records that are understandable and maintained.
+
+Before connecting a business tool, identify who owns the information, how current it is and which people should have access. Agree what can be shared with an AI service and who reviews the output. A connection adds value when the team can trust the information moving through it.
+
+## Start with a small piece of real work
+
+Conrad advised keeping the first engagement focused. When a client has several ideas, putting all of them into the first project makes the decision harder and the result harder to judge.
+
+Choose a recurring task, observe the current process and agree what improvement would be useful. Teach the team how to use the change, then test it with ordinary work and exceptions. The result should help decide which step deserves attention next.
+
+- Observe one task
+- Train and test
+- Review the result
+
+## Make ownership and ongoing work clear
+
+Our discussion also covered software spending, custom development and support. Conrad distinguished ongoing services with recurring deliverables from a completed build that may need occasional maintenance. He described the importance of being able to explain what a monthly fee pays for.
+
+For a buyer, the comparison needs to include implementation, software, hosting, testing, training and maintenance. A custom system also needs someone responsible for access, updates and recovery. Agree the operating responsibilities and support coverage alongside the build scope.
+
+## What this changes for Canary
+
+My main takeaway is to learn what the team can already do before proposing more technology. The next useful step could be hands-on guidance with existing tools, a clearer process or a small custom solution. That decision belongs in a conversation about the actual work.
+
+For Canary, this means involving the people doing the task, starting with a manageable scope and checking whether the change improves their day. A workshop should have a usable takeaway. A build should have an agreed test. Further work should follow what the team learns from using it.
+
+## About this interview
+
+Ashton Ellis interviewed Conrad Brake on November 16, 2026 for entrepreneurship coursework. Conrad is Ashton’s mentor. This edited summary draws on interview notes based on a machine-generated transcript. The agency examples reflect Conrad’s account of his team’s work.
 
 ← All insights
 

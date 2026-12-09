@@ -14,6 +14,12 @@ Canary was founded by Ashton Ellis. The path is three steps: Train (a team works
 - [Insights · N.01 · Draft](/insights/start-with-the-problem.md): Turn a recurring headache into a focused problem you can investigate, scope and test.
 - [Insights · N.02 · Draft](/insights/does-it-need-ai.md): The difference between moving information and interpreting it.
 - [Insights · N.03 · Draft](/insights/inquiry-to-next-step.md): What a lead follow-up workflow does—and where the person comes in.
+- [Insights · N.04 · AI training](/insights/canary-ai-team-workshop.md): Practical AI training for Baltimore and Towson businesses: a tailored three-hour team workshop, briefing and written readiness summary, $3,000 for up to 10 people.
+- [Insights · N.05 · AI training](/insights/openai-small-business-ai-workshops.md): What OpenAI’s investment in hands-on training can teach Baltimore and Towson teams about choosing a task worth practicing.
+- [Insights · N.06 · Field guide](/insights/agency-campaign-brief-handoff.md): Download an editable campaign brief template and use a six-field prompt to turn sales notes into a brief your design and video teams can review.
+- [Insights · N.07 · Build notes](/insights/building-an-ai-assistant-for-agency-inquiries.md): How I connected a digital contact card to a sales team’s call list, so a prospect could ask for a follow-up while the conversation was fresh.
+- [Insights · N.08 · Interview](/insights/how-a-reseller-checks-ai-generated-quotes.md): Inside the steps between a partner’s price list and the quote a salesperson approves.
+- [Insights · N.09 · Interview](/insights/conrad-brake-lets-tap-in-ai-adoption.md): Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
 - [Contact](/contact.md): Start a conversation with Canary. The first discovery call is free.
 - [Full site text](/llms-full.txt): every page in one file.
 

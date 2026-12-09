@@ -147,30 +147,28 @@ S.01 · Train · $3,000
 
 ### Train the team
 
-- Who it’s for: A team practicing on work it already does.
 - What you get: A team workshop with a published price. It starts with a free discovery call.
-- Price: $3,000 for up to 10 people · $4,000 for 11–20
-- Options: AI use policy, +$750: written rules for how AI is used.
+- Starting at: $3,000
+- Who it’s for: A team practicing on work it already does.
+- [See full pricing](/pricing.md)
 
 S.02 · Build · From $3,000
 
 ### Build a system
 
+- What you get: Forward-deployed: Canary works inside your team to build it. Connected workflows, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
+- Starting at: From $3,000
 - Who it’s for: A workflow that needs a fixed quote.
-- What you get: Forward-deployed: Canary works inside your team to build it. Connected workflows, custom logic, or a broader system.
-- Price: From $3,000. Free discovery call, then a fixed quote after scoping.
-- Options: Software subscriptions and usage are billed separately.
+- [See full pricing](/pricing.md)
 
-S.03 · Run · Three tiers
+S.03 · Run · From $350/month
 
 ### Keep it running
 
+- What you get: Monthly care for an agreed system, so it keeps running after a build.
+- Starting at: From $350/month
 - Who it’s for: Monthly care after a build.
-- Three tiers:
-  - Care, $350/month: Ongoing care for an agreed system. First 3 months included with a build.
-  - Operate, $1,000/month: A monthly operating engagement when the system needs more attention than Care.
-  - Canary Operator, $3,000–4,000/month: An embedded operator retainer for teams that want Canary inside the work, not only on call.
-- Options: Software and usage are separate.
+- [See full pricing](/pricing.md)
 
 ## Only if AI helps the work.
 

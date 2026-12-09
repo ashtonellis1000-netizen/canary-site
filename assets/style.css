@@ -267,3 +267,7 @@ section{position:relative}
 .tier .cs{flex:1}
 .portrait{width:100%;aspect-ratio:1;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;letter-spacing:.2em;color:var(--dim);background:repeating-linear-gradient(135deg,transparent 0 11px,rgba(237,237,232,.04) 11px 12px)}
 @media (max-width:900px){.wwd-row{grid-template-columns:1fr;gap:14px;padding:26px 0}}
+
+/* Services cards: one starting price */
+.cs dd.anchor{font-size:clamp(30px,2.6vw,40px);letter-spacing:-.04em;line-height:1.1}
+.cell .svc-more{margin:0 0 4px}

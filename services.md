@@ -4,40 +4,88 @@ Services · How it works
 
 Canary works inside your team, not from the outside. The proposal names who builds, reviews, and supports the work.
 
+## What we do
+
+### Six things, scaled to a small team.
+
+01 · Work layer
+
+### Workflow design and build
+
+Fix one stuck process first.
+
+We map how a recurring task is done today, then build the connected workflow with your team, inside your tools. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
+
+02 · Work layer
+
+### Team training
+
+Your people learn on their own work.
+
+A team workshop where employees practice with AI on tasks they already do and learn to judge the result. $3,000 for up to 10 people, $4,000 for 11–20, with an optional AI use policy for $750.
+
+03 · Foundations layer
+
+### Data and context
+
+Give the tools your business’s context.
+
+Before a tool is connected, we find where the information comes from, who owns it, how current it is and who should have access. What the workshop surfaces, such as real tasks, examples and corrections, carries into the build.
+
+04 · Foundations layer
+
+### Security and maintainability
+
+Built to be checked, handed over and kept.
+
+A reviewer checks each build against the agreed tests, including failed steps and approval boundaries. We use business-owned accounts where the platform permits, and the scope names the operating notes, access and recovery instructions we hand over.
+
+05 · Enablers layer
+
+### People in the loop
+
+A person on your team reviews every result.
+
+The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow. The system prepares the work; a person approves it.
+
+06 · Enablers layer
+
+### Ongoing care
+
+Keep it running.
+
+Monthly review of results and support for an agreed system, in three tiers: Care at $350/month (first 3 months included with a build), Operate at $1,000/month, and Canary Operator at $3,000–4,000/month.
+
 ## Train. Build. Run. The workshop is the front door.
 
 S.01 · Train · $3,000
 
 ### Train the team
 
-Best for a team practicing on work it already does.
-
-- Workshop: Up to 10 people
-- 11–20 people: $4,000
-- AI use policy: $750
-- More: See pricing
+- Who it’s for: A team practicing on work it already does.
+- What you get: A team workshop with a published price. It starts with a free discovery call.
+- Price: $3,000 for up to 10 people · $4,000 for 11–20
+- Options: AI use policy, +$750: written rules for how AI is used.
 
 S.02 · Build · From $3,000
 
 ### Build a system
 
-Best for a workflow that needs a fixed quote.
+- Who it’s for: A workflow that needs a fixed quote.
+- What you get: Forward-deployed: Canary works inside your team to build it. Connected workflows, custom logic, or a broader system.
+- Price: From $3,000. Free discovery call, then a fixed quote after scoping.
+- Options: Software subscriptions and usage are billed separately.
 
-- How: Inside your team
-- Discovery call: Free
-- Quote: Fixed, after scope
-- Software & usage: Billed separately
-
-S.03 · Run · $350/month
+S.03 · Run · Three tiers
 
 ### Keep it running
 
-Best for monthly care after a build.
-
-- Care: First 3 months incl.
-- Operate: $1,000/month
-- Canary Operator: $3,000–4,000/mo
-- Software & usage: Separate
+- Who it’s for: Monthly care after a build.
+- Three tiers:
+  - Care, $350/month: Ongoing care for an agreed system. First 3 months included with a build.
+  - Operate, $1,000/month: A monthly operating engagement when the system needs more attention than Care.
+  - Canary Operator, $3,000–4,000/month: An embedded operator retainer for teams that want Canary inside the work, not only on call.
+- Options: Software and usage are separate.
 
 ## Only if AI helps the work.
 

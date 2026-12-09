@@ -248,3 +248,22 @@ section{position:relative}
 .phero:has(.pimg.contact):after{display:none}
 .pimg.contact{left:36%;width:64%;filter:brightness(1.35);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 30%,#000 84%,transparent 100%),linear-gradient(to right,transparent 0,#000 20%);mask-image:linear-gradient(to bottom,transparent 0,#000 30%,#000 84%,transparent 100%),linear-gradient(to right,transparent 0,#000 20%)}
 @media (max-width:900px){.pimg.contact{left:0;width:100%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 30%,#000 84%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 30%,#000 84%,transparent 100%)}}
+
+/* What we do + card structure + team */
+.wwd{border-top:1px solid var(--line)}
+.wwd-row{display:grid;grid-template-columns:3fr 9fr;gap:40px;padding:34px 0;border-bottom:1px solid var(--line)}
+.wwd-row h3{font-size:clamp(24px,2.4vw,34px);letter-spacing:-.03em;margin:0 0 10px;color:var(--ink);font-weight:400}
+.wwd-p{color:var(--ink);font-size:19px;margin:0 0 12px;max-width:40ch}
+.wwd-row .p{margin:0;max-width:60ch}
+.cs{margin:0 0 28px;border-top:1px solid var(--line)}
+.cs>div{padding:12px 0;border-bottom:1px dashed var(--line)}
+.cs dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:0 0 6px}
+.cs dd{margin:0;color:var(--ink);font-size:15px;line-height:1.45}
+.runs{list-style:none;margin:0;padding:0}
+.runs li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:9px 0;border-top:1px dashed var(--line)}
+.runs li:first-child{border-top:0;padding-top:0}
+.runs .rn{color:var(--ink)}.runs .rp{font-family:var(--mono);font-size:12px;color:var(--ink);text-align:right}
+.runs .rd{grid-column:1/-1;color:var(--mute);font-size:14px}
+.tier .cs{flex:1}
+.portrait{width:100%;aspect-ratio:1;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;letter-spacing:.2em;color:var(--dim);background:repeating-linear-gradient(135deg,transparent 0 11px,rgba(237,237,232,.04) 11px 12px)}
+@media (max-width:900px){.wwd-row{grid-template-columns:1fr;gap:14px;padding:26px 0}}

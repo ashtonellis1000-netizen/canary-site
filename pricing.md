@@ -10,11 +10,10 @@ T.01 · Train · Start here
 
 $3,000
 
-Best for a team practicing on work it already does.
-
-- Up to 10 people. $4,000 for 11–20.
-- Optional AI use policy, $750.
-- Starts with a free discovery call.
+- Who it’s for: A team practicing on work it already does.
+- What you get: A team workshop with a published price. It starts with a free discovery call.
+- Price: $3,000 for up to 10 people · $4,000 for 11–20
+- Options: AI use policy, +$750: written rules for how AI is used.
 
 T.02 · Build
 
@@ -22,23 +21,23 @@ T.02 · Build
 
 From $3,000
 
-Best for a workflow that needs a fixed quote.
+- Who it’s for: A workflow that needs a fixed quote.
+- What you get: Forward-deployed: Canary works inside your team to build it. Connected workflows, custom logic, or a broader system.
+- Price: From $3,000. Free discovery call, then a fixed quote after scoping.
+- Options: Software subscriptions and usage are billed separately.
 
-- Forward-deployed: Canary works inside your team to build it.
-- Free discovery call, then a fixed quote.
-- Software subscriptions and usage are billed separately.
-
-T.03 · Run
+T.03 · Run · Three tiers
 
 ### Keep it running
 
-$350/month
+From $350/month
 
-Best for monthly care after a build.
-
-- First 3 months included with a build.
-- Fuller plans: Operate, $1,000/month. Canary Operator, $3,000–4,000/month, an embedded retainer.
-- Software and usage are separate.
+- Who it’s for: Monthly care after a build.
+- Three tiers:
+  - Care, $350/month: Ongoing care for an agreed system. First 3 months included with a build.
+  - Operate, $1,000/month: A monthly operating engagement when the system needs more attention than Care.
+  - Canary Operator, $3,000–4,000/month: An embedded operator retainer for teams that want Canary inside the work, not only on call.
+- Options: Software and usage are separate.
 
 Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · AI Review, $500 (credited toward builds of $3,000 or more) · Founding pilot, $2,000 (3 slots) · Manufacturer training, $10,000–12,000.
 

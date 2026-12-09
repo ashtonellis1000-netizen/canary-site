@@ -12,6 +12,14 @@ Ashton Ellis majors in finance and minors in marketing at Towson University. He 
 
 He founded Canary so a wider range of businesses could use that approach. He starts by finding where work gets stuck, then designs the fix around how the business already operates.
 
+## Jack Rissling
+
+Technical Specialist
+
+Jack Rissling built custom software to help clients improve their daily operations during his cybersecurity internship. That work gave him hands-on experience turning business needs into software used in real client environments. He majors in computer science and mathematics at Towson University, with concentrations in computational data science and artificial intelligence.
+
+Jack partnered with Ashton to bring that experience to Canary’s technical design and development. His cybersecurity background shapes his focus on security, maintainability, and room to grow, with systems designed to support how a business works today and adapt as its needs change.
+
 ## Bring one stuck process.
 
 The first discovery call is free.

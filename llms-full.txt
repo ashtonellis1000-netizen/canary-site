@@ -405,6 +405,8 @@ Insights
 
 Interviews and field notes on how teams use AI in their daily work.
 
+Research: a technical white paper on how we check AI-assisted work. [Read the research](/research.md)
+
 N.01 · Getting started
 
 ### Start with the problem. Then choose the build.

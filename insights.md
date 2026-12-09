@@ -4,19 +4,19 @@ Insights
 
 Interviews and field notes on how teams use AI in their daily work.
 
-N.01 · Draft
+N.01 · Getting started
 
 ### Start with the problem. Then choose the build.
 
 Turn a recurring headache into a focused problem you can investigate, scope and test.
 
-N.02 · Draft
+N.02 · Systems explained
 
 ### Does this workflow actually need AI?
 
 The difference between moving information and interpreting it.
 
-N.03 · Draft
+N.03 · Workflow examples
 
 ### From a new inquiry to a clear next step.
 

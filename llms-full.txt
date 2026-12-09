@@ -344,19 +344,19 @@ Insights
 
 Interviews and field notes on how teams use AI in their daily work.
 
-N.01 · Draft
+N.01 · Getting started
 
 ### Start with the problem. Then choose the build.
 
 Turn a recurring headache into a focused problem you can investigate, scope and test.
 
-N.02 · Draft
+N.02 · Systems explained
 
 ### Does this workflow actually need AI?
 
 The difference between moving information and interpreting it.
 
-N.03 · Draft
+N.03 · Workflow examples
 
 ### From a new inquiry to a clear next step.
 
@@ -414,15 +414,47 @@ Published only after a pilot finishes and the client agrees.
 
 Source: /insights/start-with-the-problem.md
 
-Insights · N.01 · Draft
+Insights · N.01 · Getting started
 
 # Start with the problem. Then choose the build.
 
 Turn a recurring headache into a focused problem you can investigate, scope and test.
 
-Draft
+By Ashton Ellis · 3 min read
 
-The full article is in draft. This page shows the cover and summary only.
+A useful solution starts with a specific problem. Find where work gets stuck, understand the cause, then choose a focused change you can test. A handoff between people or tools is one place to look; an automation is one possible way to improve it.
+
+## Pick a handoff you can see.
+
+Consider a service inquiry. It arrives through a website, lands in an inbox, gets copied into a customer record, and eventually reaches the person who can respond. The opportunity is the gap between those steps.
+
+Choose one transition: a completed form becoming a record assigned to a person. Write down what starts it, which details must move, and what a correct result looks like. “Make sales more efficient” is a goal. “Create one assigned record for each valid inquiry” is a workflow.
+
+## Make the input less ambiguous.
+
+List the fields the next person actually needs. For an inquiry, that might be a name, a reply address, the requested service, and the original message. Decide what to do when a field is missing.
+
+Check where the information comes from and whether the receiving tool can accept it through an integration. If the information cannot be accessed reliably, resolve that constraint before adding an AI step.
+
+## Measure the current work.
+
+Observe a small sample of real cases before changing the process. Record how long the handoff takes, how often information is re-entered, and what requires correction.
+
+For illustration: 30 handoffs at four minutes each represent two hours of manual work. That is a starting estimate, not a promise of two hours saved. Review, maintenance, and unusual cases will still take time. Compare the full process after the change.
+
+> A useful first measure: correct, assigned records created without someone copying the details.
+
+## Try the cases that do not fit.
+
+A good demo handles the ideal inquiry. A useful workflow also handles a repeated submission, an empty message, and a tool that is temporarily unavailable. Decide whether each case should be retried, skipped, or sent to a person.
+
+Run the workflow alongside the existing process first. Check the results before allowing it to change live records. Expand its role only when its behavior is understandable and someone owns the exceptions.
+
+## Your starting brief.
+
+Finish this sentence: “When this event happens, move these details to this place, notify this person, and stop for review if this condition appears.”
+
+If you can fill in those blanks, you have something concrete to discuss with a builder. The first project should prove a useful connection. It can grow from there.
 
 ← All insights
 
@@ -430,15 +462,41 @@ The full article is in draft. This page shows the cover and summary only.
 
 Source: /insights/does-it-need-ai.md
 
-Insights · N.02 · Draft
+Insights · N.02 · Systems explained
 
 # Does this workflow actually need AI?
 
 The difference between moving information and interpreting it.
 
-Draft
+By Wayne Shields · 2 min read
 
-The full article is in draft. This page shows the cover and summary only.
+Some of the most useful automations have no AI in them. Choosing the simplest dependable method makes the result easier to explain and maintain.
+
+## Use rules for fixed decisions.
+
+If a request arrives with a service selected from a form, a rule can send it to the matching team. If an appointment has a date and time, a scheduled step can create a reminder. These tasks already contain the information needed to act.
+
+There is little reason to ask a language model to interpret a field that has an agreed value. A direct connection is usually easier to test: this value leads to this destination.
+
+## Consider AI when language needs interpretation.
+
+A free-text message is different. Someone might describe the same service in several ways, include unrelated context, or ask two questions in one paragraph. An AI step can help propose a category or prepare a summary.
+
+The distinction is practical: an integration moves information between tools; an AI model interprets or generates information. A single workflow can use both, but they solve different parts of the problem.
+
+> An integration is the connection. AI is an optional step inside the workflow.
+
+## Separate a suggestion from an action.
+
+Suppose a model suggests that a message belongs with the support team. Validate the output against an allowed set of categories. Keep the original message available so a reviewer can check what was inferred.
+
+A model’s answer should not automatically become permission to send a message, alter an account, or make a commitment. Define the actions the workflow may take and which ones need approval.
+
+## Ask a builder to explain the boundary.
+
+Ask which steps use fixed rules, which use a model, and what happens if the model returns an unusable answer. Ask where data goes and how access to connected tools is controlled.
+
+A clear explanation should identify a trigger, an input, a transformation, and an output. If removing the AI step would leave the task working just as well, start without it.
 
 ← All insights
 
@@ -446,15 +504,51 @@ The full article is in draft. This page shows the cover and summary only.
 
 Source: /insights/inquiry-to-next-step.md
 
-Insights · N.03 · Draft
+Insights · N.03 · Workflow examples
 
 # From a new inquiry to a clear next step.
 
 What a lead follow-up workflow does—and where the person comes in.
 
-Draft
+By Ashton Ellis · 3 min read
 
-The full article is in draft. This page shows the cover and summary only.
+“Automated follow-up” can mean anything from a notification to a system sending messages on your behalf. Here is one deliberately limited example: capture the inquiry, prepare a draft, and ask a person to review it.
+
+## 1. Receive the inquiry.
+
+A customer fills in a form or reaches an agreed inquiry channel. In this example, the details enter a workflow that prepares them for the person responsible for follow-up.
+
+The workflow checks the required fields, checks for duplicates, and keeps the customer’s original message available alongside any proposed summary.
+
+- Form submitted
+- Details checked
+- Existing record checked
+
+## 2. Prepare the context.
+
+The workflow creates or updates a lead record in the agreed customer system. If the message needs interpretation, an AI step may propose a short summary and a service category.
+
+Use approved information when preparing a response. If pricing or availability is unknown, the draft should leave that question for the team. It should not invent an answer to make the message sound complete.
+
+## 3. Put a person at the decision point.
+
+The assigned team member receives the original inquiry, relevant context, and a proposed reply. They edit, approve, or reject it. In this example, the workflow does not contact the customer before approval.
+
+That boundary matters. Preparing a draft and sending a reply are separate actions. Decide explicitly which actions are allowed, who can approve them, and what should happen when no one responds.
+
+> This example ends with a reviewed next step. It does not promise unattended selling.
+
+## 4. Make failure visible.
+
+If the customer system is unavailable, the inquiry needs a visible place to wait. If a retry runs, it should not create another copy of the same lead. If a message cannot be interpreted, send the original to a named person.
+
+Keep a record of what happened and notify the owner when an action fails. A quiet failure is difficult to spot when everyone assumes the workflow is running.
+
+## 5. Check the outcome.
+
+Review whether inquiries reach the right person, how often drafts need substantial changes, and whether duplicate or missing records appear. Compare the time to a useful next step with the previous process.
+
+The useful result is a dependable handoff your team can understand. Faster replies only matter if the context is right and the customer receives an appropriate response.
 
 ← All insights
 

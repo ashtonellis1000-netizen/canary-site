@@ -44,9 +44,9 @@ void main(){vec2 c=gl_PointCoord-.5;float d=length(c);
  float e=1.-smoothstep(.3,.5,d);gl_FragColor=vec4(vec3(.929,.929,.91)*e*v_a,e*v_a);}`;
 // regions in normalized image coords
 const CFG={
- handoff:{mode:0,align:1,cls(x,y,r){ if(y>.585)return 1;
-   if(x>.795)return 2; if(x>.70){const f=(x-.70)/.095;return r<.12+f*.55?2:(r>.982?3:0)} return 0},
-   handH:[.672,.418],handA:[.712,.418]},
+ handoff:{mode:0,align:1,cls(x,y,r){ // two particle hands (Creation-of-Adam pose); the right hand dissolves toward the right
+   if(x>.912)return 2; if(x>.732){const f=(x-.732)/.18;return r<.04+f*.9?2:(r>.985?3:0)} return 0},
+   handH:[.654,.5],handA:[.654,.5]},
  review:{mode:1,align:0,cls(x,y,r){ if(x>.43&&x<.555&&y>.43&&y<.63)return 0; // the sheet
    if(x<.265&&y<.84)return 2; if(x<.35&&y<.27)return 2; if(x>.36&&x<.47&&y>.37&&y<.545)return 2; return 0},
    sheet:[.505,.47]}
@@ -74,11 +74,11 @@ function init(c){
   gl.uniform3f(u.fit,fw,ox,oy);gl.uniform1f(u.t,t);gl.uniform1f(u.dpr,d);gl.uniform1f(u.sz,Math.max(1,fw/1280));gl.uniform1f(u.mode,cfg.mode);
   let sx,sy,sz=Math.max(5,fw*.0058),sa=1;
   if(cfg.mode===0){ // light: forms at the AI hand, crosses to the person, rests, fades. 8 s loop
-   const L=8,ph=(t%L)/L,[ax,ay]=cfg.handA,[hx,hy]=cfg.handH;const e=x=>x*x*(3-2*x);
-   if(ph<.3){sx=ax;sy=ay;sa=e(Math.min(1,ph/.3));sz*=.4+.6*sa}
+   const L=8,ph=(t%L)/L,[ax,ay]=cfg.handA,[hx,hy]=cfg.handH;const e=x=>x*x*(3-2*x);sz*=1.7;
+   if(ph<.3){sx=ax;sy=ay;sa=.6+.4*e(Math.min(1,ph/.3));sz*=.7+.3*sa}
    else if(ph<.5){const q=e((ph-.3)/.2);sx=ax+(hx-ax)*q;sy=ay+(hy-ay)*q-Math.sin(q*Math.PI)*.018}
    else if(ph<.9){sx=hx;sy=hy;sa=.85+.15*Math.sin(t*2.6)}
-   else{sx=hx;sy=hy;sa=1-e((ph-.9)/.1)}
+   else{sx=hx;sy=hy;sa=.6+.4*(1-e((ph-.9)/.1))}
    gl.uniform2f(u.hand,ax,ay);
   }else{ // a small approval dot on the sheet, pulses once per 3.6 s stream cycle
    [sx,sy]=cfg.sheet;sz*=.7;sa=.55+.45*Math.pow(Math.max(0,Math.sin(t/3.6*Math.PI*2)),3);gl.uniform2f(u.hand,sx,sy)}

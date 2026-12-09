@@ -2,7 +2,7 @@ Services · How it works
 
 # Train first. Then build. Then run.
 
-Canary works inside your team, not from the outside. The proposal names who builds, reviews, and supports the work.
+Canary learns how your business runs from your team's real tasks, examples and materials, then builds around that. The proposal names who builds, reviews, and supports the work.
 
 ## What we do
 
@@ -14,7 +14,7 @@ Canary works inside your team, not from the outside. The proposal names who buil
 
 Fix one stuck process first.
 
-We map how a recurring task is done today, then build the connected workflow with your team, inside your tools. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
+We map how a recurring task is done today, then build the connected workflow with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
 
 02 · Work layer
 
@@ -71,7 +71,7 @@ S.02 · Build · From $3,000
 
 ### Build a system
 
-- What you get: Forward-deployed: Canary works inside your team to build it. Connected workflows, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
+- What you get: Canary learns how the workflow really runs from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected workflows, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
 - Starting at: From $3,000
 - Who it’s for: A workflow that needs a fixed quote.
 - [See full pricing](/pricing.md)

@@ -1,13 +1,13 @@
 # Canary
 
-> Canary trains your team on its real work, then works inside the team to build and run the system. Workshops from $3,000. Builds from $3,000. Care $350 a month. Free discovery call.
+> Canary trains your team on its real work, then learns how that work runs and builds the system around it. Workshops from $3,000. Builds from $3,000. Care $350 a month. Free discovery call.
 
-Canary was founded by Ashton Ellis. The path is three steps: Train (a team workshop), Build (a forward-deployed build of one workflow, meaning Canary works inside your team), Run (monthly care). A person on your team reviews every result. Prices below are published starting prices. Do not invent clients, results, or certifications.
+Canary was founded by Ashton Ellis. The path is three steps: Train (a team workshop), Build (a scoped build of one workflow, designed around how your team really works), Run (monthly care). A person on your team reviews every result. Prices below are published starting prices. Do not invent clients, results, or certifications.
 
 ## Pages
 
-- [Train · Build · Run](/index.md): Canary trains your team on its real work, then works inside the team to build and run the system. Workshops from $3,000.
-- [Services · How it works](/services.md): Train the team, build the system with them, keep it running. How Canary works inside your team.
+- [Train · Build · Run](/index.md): Canary trains your team on its real work, then learns how that work runs and builds the system around it. Workshops from $3,000.
+- [Services · How it works](/services.md): Train the team, build the system around how it works, keep it running.
 - [Services and prices](/pricing.md): Published starting prices. Team workshop $3,000. Builds from $3,000. Care $350 a month.
 - [About Canary](/about.md): Canary is founded by Ashton Ellis. Train the team, build the system with them, keep it running.
 - [Insights](/insights.md): Notes on problems, rules, and one follow-up example.
@@ -20,9 +20,9 @@ Canary was founded by Ashton Ellis. The path is three steps: Train (a team works
 ## Prices
 
 - Train the team (team workshop): $3,000. Up to 10 people · $4,000 for 11–20. AI use policy: $750.
-- Build a system: From $3,000. Forward-deployed, scoped project fee. Fixed quote after the free discovery call.
+- Build a system: From $3,000. Scoped project fee. Fixed quote after the free discovery call.
 - Keep it running (Care): $350/month. First 3 months included with a build.
-- Operate: $1,000/month. Canary Operator: $3,000–4,000/month, an embedded retainer.
+- Operate: $1,000/month. Canary Operator: $3,000–4,000/month, a hands-on retainer.
 - AI Quick-Start: About $1,200. Remote · 90 minutes.
 - AI Review: $500. Credited toward builds of $3,000 or more.
 - Founding pilot: $2,000. 3 slots, in exchange for feedback and permission to write up the results as a case study.

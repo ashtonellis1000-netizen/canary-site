@@ -22,7 +22,7 @@ T.02 · Build
 From $3,000
 
 - Who it’s for: A workflow that needs a fixed quote.
-- What you get: Forward-deployed: Canary works inside your team to build it. Connected workflows, custom logic, or a broader system.
+- What you get: Canary learns how the workflow really runs from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected workflows, custom logic, or a broader system.
 - Price: From $3,000. Free discovery call, then a fixed quote after scoping.
 - Options: Software subscriptions and usage are billed separately.
 
@@ -36,7 +36,7 @@ From $350/month
 - Three tiers:
   - Care, $350/month: Ongoing care for an agreed system. First 3 months included with a build.
   - Operate, $1,000/month: A monthly operating engagement when the system needs more attention than Care.
-  - Canary Operator, $3,000–4,000/month: An embedded operator retainer for teams that want Canary inside the work, not only on call.
+  - Canary Operator, $3,000–4,000/month: A hands-on retainer with a dedicated point of contact and regular working sessions, for teams that want ongoing Canary involvement.
 - Options: Software and usage are separate.
 
 Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · AI Review, $500 (credited toward builds of $3,000 or more) · Founding pilot, $2,000 (3 slots) · Manufacturer training, $10,000–12,000.
@@ -45,9 +45,9 @@ Software subscriptions and usage are billed separately.
 
 ## Every price, and the questions before the first call.
 
-### What does “inside your team” mean?
+### How does Canary learn how our business works?
 
-Forward-deployed means Canary works alongside your people, in your tools and on your real work, instead of building elsewhere and handing it over. The written scope names who does what, who reviews the result, and how your team takes over.
+We learn from your team: your real tasks, examples, documents and data, shared through the workshop, discovery calls and materials you send. Then we design and build the system around that, and your team stays involved through reviews and approvals. The written scope names who does what, who reviews the result, and how your team takes over.
 
 ### Where should I start?
 
@@ -87,7 +87,7 @@ First 3 months included with a build. Ongoing care for an agreed system. The fir
 
 ### Canary Operator, $3,000–4,000/month
 
-Forward-deployed, embedded retainer. An embedded operator retainer for teams that want Canary inside the work, not only on call.
+A hands-on retainer with a dedicated point of contact and regular working sessions, for teams that want ongoing Canary involvement.
 
 ### Operate, $1,000/month
 

@@ -2,7 +2,7 @@ About Canary
 
 # One thing, done well.
 
-Canary trains teams, then works inside them to build and run business systems. A person on your team reviews every result.
+Canary trains teams, then learns how the business runs and builds systems around it. A person on your team reviews every result.
 
 ## Ashton Ellis
 

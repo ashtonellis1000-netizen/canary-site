@@ -2,9 +2,9 @@ Train · Build · Run
 
 # Train your team for the tools of tomorrow.
 
-A workshop on your team's real work. Then Canary works inside your team to build and run the system. A person reviews every result.
+A workshop on your team's real work. Then Canary learns how that work runs and builds the system around it. A person reviews every result.
 
-## Train. Build. Run. Canary works inside your team.
+## Train. Build. Run. Built around how your business works.
 
 Start here
 
@@ -16,7 +16,7 @@ Price: $3,000 · $4,000 for 11–20
 
 ### Build
 
-Forward-deployed: we work inside your team to build one workflow. A person on your team reviews the result.
+We learn how one workflow really runs, from your team's real tasks and materials, then build the system around it. A person on your team reviews the result.
 
 Price: From $3,000 · fixed quote
 

@@ -86,3 +86,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 /* concentric control inside the pill (navigation layer: solid, rounded to match) */
 .head .btn{border-radius:999px;height:42px;padding:0 20px}
+
+/* ---------- live particle images ---------- */
+.lv-cv{pointer-events:none}
+.lv-abs{position:absolute;z-index:1}
+img.lv-on{opacity:.42;transition:opacity 1.2s}
+img.pimg.lv-on{opacity:.5}

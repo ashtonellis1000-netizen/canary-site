@@ -8,7 +8,7 @@ window.__canaryR=window.__canaryR||[];
 const VS=`
 attribute vec2 a_p;attribute vec3 a_d; // d = lum, seed, type
 uniform vec2 u_res;uniform vec3 u_fit;uniform float u_t,u_dpr,u_sz,u_mode;uniform vec2 u_sun;uniform vec4 u_light; // light: x,y,size,alpha
-uniform vec2 u_hand;
+uniform vec2 u_hand;uniform vec3 u_m;uniform float u_in;
 varying float v_a;varying float v_k;
 float h(float n){return fract(sin(n)*43758.5453);}
 void main(){
@@ -34,7 +34,10 @@ void main(){
   p.y+=sin(p.x*26.-u_t*1.1)*.0035+sin(p.x*61.+u_t*.7)*.0012;
  }
  p+=j*(1.2/u_fit.x);a*=fl;
- vec2 s=(u_fit.yz+p*u_fit.x)/u_res*2.-1.;gl_Position=vec4(s.x,-s.y,0.,1.);
+ vec2 sp=u_fit.yz+p*u_fit.x;
+ float q=clamp(u_in*1.7-sd*.7,0.,1.);q=q*q*(3.-2.*q);float an=sd*43.98;sp+=vec2(cos(an),sin(an))*(80.+h(sd*5.3)*260.)*(1.-q);a*=q;
+ vec2 dm=sp-u_m.xy;float L=length(dm)+.001;float f=1.-smoothstep(0.,130.,L);sp+=dm/L*f*f*38.*u_m.z;a*=1.+f*u_m.z*.6;
+ vec2 s=sp/u_res*2.-1.;gl_Position=vec4(s.x,-s.y,0.,1.);
  gl_PointSize=(.85+lum*1.25)*u_sz*u_dpr;v_a=clamp(a,0.,1.);
 }`;
 const FS=`precision mediump float;varying float v_a;varying float v_k;
@@ -64,12 +67,13 @@ function init(c){
  const bp=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bp);gl.bufferData(gl.ARRAY_BUFFER,Q,gl.STATIC_DRAW);const lp=gl.getAttribLocation(pr,'a_p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
  const bd=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bd);gl.bufferData(gl.ARRAY_BUFFER,D,gl.STATIC_DRAW);const ld=gl.getAttribLocation(pr,'a_d');gl.enableVertexAttribArray(ld);gl.vertexAttribPointer(ld,3,gl.FLOAT,false,0,0);
  gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
- const U=k=>gl.getUniformLocation(pr,k);const u={res:U('u_res'),fit:U('u_fit'),t:U('u_t'),dpr:U('u_dpr'),sz:U('u_sz'),mode:U('u_mode'),sun:U('u_sun'),light:U('u_light'),hand:U('u_hand')};
- const it={vis:true,c};new IntersectionObserver(e=>{it.vis=e[0].isIntersecting},{rootMargin:'100px'}).observe(c);
+ const U=k=>gl.getUniformLocation(pr,k);const u={res:U('u_res'),fit:U('u_fit'),t:U('u_t'),dpr:U('u_dpr'),sz:U('u_sz'),mode:U('u_mode'),sun:U('u_sun'),light:U('u_light'),hand:U('u_hand'),m:U('u_m'),inn:U('u_in')};
+ let mx=-1e4,my=-1e4,tx=-1e4,ty=-1e4,ms=0,mt=0,t0=null;addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();tx=e.clientX-r.left;ty=e.clientY-r.top;mt=(ty>-40&&ty<r.height+40)?1:0},{passive:true});
+ const it={vis:true,c};new IntersectionObserver(e=>{it.vis=e[0].isIntersecting;if(it.vis&&t0===null)t0=performance.now()},{rootMargin:'100px'}).observe(c);
  function draw(tms){const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);const W=Math.round(r.width*d),H=Math.round(r.height*d);if(c.width!==W||c.height!==H){c.width=W;c.height=H}
   gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
   const iw=16,ih=9,sc=Math.max(r.width/iw,r.height/ih),fw=iw*sc,fh=ih*sc;const ox=(r.width-fw)*cfg.align,oy=(r.height-fh)/2;
-  const t=tms/1000;gl.uniform2f(u.res,r.width,r.height);gl.uniform3f(u.fit,fw,ox,oy*(fw/fw));
+  const t=tms/1000;mx+=(tx-mx)*.18;my+=(ty-my)*.18;ms+=(mt-ms)*.08;gl.uniform3f(u.m,mx,my,ms);gl.uniform1f(u.inn,REC||t0===null?1:Math.min(1,(tms-t0)/1800));gl.uniform2f(u.res,r.width,r.height);gl.uniform3f(u.fit,fw,ox,oy*(fw/fw));
   // fit uses one scale for x and y: p is normalized to width for x and height for y, so pass separate via trick
   gl.uniform3f(u.fit,fw,ox,oy);gl.uniform1f(u.t,t);gl.uniform1f(u.dpr,d);gl.uniform1f(u.sz,Math.max(1,fw/1280));gl.uniform1f(u.mode,cfg.mode);
   let sx,sy,sz=Math.max(5,fw*.0058),sa=1;

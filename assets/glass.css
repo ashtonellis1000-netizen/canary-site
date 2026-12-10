@@ -1,0 +1,94 @@
+/* Canary — glass preview styles.
+   Loaded only by /glass-a/ and /glass-b/. Live pages don't use this file.
+   .glass-a = Frost  (frosted glass, same look in every browser)
+   .glass-b = Liquid (frosted + edge refraction in Chrome/Edge; frosted fallback elsewhere) */
+
+/* ---------- shared glass layer ----------
+   The glass sits on a ::before layer behind the content, so a dropdown or
+   button inside the header can still see the page behind it. */
+.glass-a .btn,.glass-b .btn,
+.glass-a .facts .label,.glass-b .facts .label{position:relative;z-index:0}
+
+.glass-a .head:before,.glass-b .head:before,
+.glass-a .btn:before,.glass-b .btn:before,
+.glass-a .facts .label:before,.glass-b .facts .label:before,
+.gl-switch:before{
+  content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;
+  background:var(--gl-tint,rgba(237,237,232,.06));
+  -webkit-backdrop-filter:blur(var(--gl-blur,16px)) saturate(160%);
+  backdrop-filter:var(--lg-filter,blur(var(--gl-blur,16px)) saturate(160%));
+}
+/* bright rim: a 1px light edge, stronger at the top-left */
+.glass-a .head:after,.glass-b .head:after,
+.glass-a .btn:after,.glass-b .btn:after,
+.glass-a .facts .label:after,.glass-b .facts .label:after,
+.gl-switch:after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;
+  background:linear-gradient(135deg,rgba(255,255,255,var(--gl-rim,.38)) 0%,rgba(255,255,255,.08) 38%,rgba(255,255,255,.04) 62%,rgba(255,255,255,calc(var(--gl-rim,.38) * .6)) 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+}
+
+/* ---------- header: floating glass pill ---------- */
+.glass-a .head,.glass-b .head{
+  top:14px;left:50%;right:auto;transform:translateX(-50%);
+  width:min(1180px,calc(100% - 28px));border-radius:999px;border:0;
+  background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06);
+}
+.glass-a .head .w,.glass-b .head .w{height:60px;padding:0 10px 0 26px}
+.glass-a .head.scrolled,.glass-b .head.scrolled{--gl-tint:rgba(20,20,18,.42)}
+
+/* ---------- buttons: glass pills ---------- */
+.glass-a .btn,.glass-b .btn{
+  border:0;border-radius:999px;height:42px;padding:0 20px;
+  background:transparent;color:var(--ink);
+  box-shadow:0 6px 22px rgba(0,0,0,.28);
+  transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s;
+}
+.glass-a .btn:hover,.glass-b .btn:hover{background:transparent;color:var(--ink);transform:translateY(-1px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.glass-a .btn:active,.glass-b .btn:active{transform:scale(.97)}
+.glass-a .btn:not(.ghost),.glass-b .btn:not(.ghost){--gl-tint:rgba(237,237,232,.16);--gl-rim:.55}
+.glass-a .btn.ghost,.glass-b .btn.ghost{--gl-tint:rgba(237,237,232,.04)}
+.glass-a .btn:hover .arr,.glass-b .btn:hover .arr{transform:translateX(3px)}
+.glass-a .btn.full,.glass-b .btn.full{height:50px}
+
+/* ---------- hero price facts: glass chips ---------- */
+.glass-a .facts,.glass-b .facts{gap:10px}
+.glass-a .facts .label,.glass-b .facts .label{padding:10px 16px;border-radius:999px;--gl-tint:rgba(237,237,232,.05);--gl-blur:12px}
+
+/* ---------- mobile menu: glass panel under the pill ---------- */
+@media (max-width:900px){
+  .glass-a .head,.glass-b .head{top:10px;width:calc(100% - 20px)}
+  .glass-a .head .w,.glass-b .head .w{height:56px;padding:0 18px 0 20px}
+  .glass-a .head .btn,.glass-b .head .btn{display:none}
+  .glass-a .nav,.glass-b .nav{
+    top:calc(100% + 10px);left:0;right:0;border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:10px 22px 16px;
+    background:rgba(14,14,12,.9);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);
+    box-shadow:0 18px 50px rgba(0,0,0,.45);
+  }
+}
+
+/* ---------- Variation B: Liquid ----------
+   Stronger rim, a little more depth, and a faint warm glow on the main button.
+   The edge "lens" bend is added by liquid-glass.js in Chrome/Edge. */
+.glass-b{--gl-rim:.5}
+.glass-b .head{box-shadow:0 14px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(255,255,255,.04)}
+.glass-b .head:before{--gl-tint:rgba(237,237,232,.03)}
+.glass-b .btn:not(.ghost){--gl-tint:rgba(237,214,59,.10);box-shadow:0 8px 28px rgba(0,0,0,.35),0 0 24px rgba(237,214,59,.10)}
+.glass-b .btn:not(.ghost):hover{box-shadow:0 12px 34px rgba(0,0,0,.4),0 0 34px rgba(237,214,59,.18)}
+.glass-b .btn,.glass-b .facts .label{box-shadow:0 8px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.14)}
+/* soft highlight blob on the upper half, like light on a curved surface */
+.glass-b .btn .arr{position:relative}
+.glass-b .head .w:before{content:"";position:absolute;inset:0;border-radius:999px;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% -30%,rgba(255,255,255,.09),rgba(255,255,255,0) 60%)}
+
+/* ---------- preview switcher (preview pages only) ---------- */
+.gl-switch{position:fixed;right:18px;bottom:18px;white-space:nowrap;z-index:60;display:flex;align-items:center;gap:4px;
+  padding:6px;border-radius:999px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  --gl-tint:rgba(20,20,18,.5);--gl-blur:20px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.gl-switch>span{color:var(--mute);padding:0 10px 0 12px}
+.gl-switch a{color:var(--mute);padding:9px 14px;border-radius:999px;transition:color .2s,background .2s}
+.gl-switch a:hover{color:var(--ink)}
+.gl-switch a[aria-current]{color:#000;background:var(--ink)}
+@media (max-width:600px){.gl-switch{right:50%;transform:translateX(50%);bottom:12px}.gl-switch>span,.gl-switch .lg-long{display:none}.gl-switch a{padding:9px 14px}}

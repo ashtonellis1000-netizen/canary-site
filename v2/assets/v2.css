@@ -1,0 +1,88 @@
+/* Canary v2 — visual-only layer on top of style.css.
+   Only loaded by pages inside /v2/. No content changes. */
+
+/* ---------- 1. Contrast: text that used --dim (#4a4a46, 2.4:1) -> 4.9:1 ---------- */
+:root{--dim-text:#7a7a73}
+.hud,.note,.fgrid h4,.irow.ph-row,.irow.ph-row h3,.field label,.icard.soft h3,.icard.soft .label,.icard.soft p,.cs dt,.abyline .ameta,.ph .slot,.step .out:before{color:var(--dim-text)}
+
+/* ---------- 2. Tiny mono labels: 10px -> 11.5px, 11px -> 12px ---------- */
+.hud,.fgrid h4,.field label{font-size:11.5px}
+.label,.nav a,.btn,.cs dt,.menu-t{font-size:12px}
+
+/* ---------- 3. Keyboard focus ---------- */
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:2px solid var(--sun);outline-offset:3px;border-radius:2px}
+
+/* ---------- 4. Liquid Glass header (navigation layer only) ----------
+   Tier 0 solid -> Tier 1 frosted -> Tier 2 lens (added by v2-glass.js in Chromium). */
+.head{
+  top:14px;left:50%;right:auto;transform:translateX(-50%);
+  width:min(1180px,calc(100% - 28px));border-radius:999px;border:0;
+  background:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  box-shadow:0 0 0 1px rgba(0,0,0,.5),0 10px 34px rgba(0,0,0,.42);
+}
+.head .w{height:60px;padding:0 10px 0 26px}
+/* glass body: Tier 0 solid by default */
+.head:before{
+  content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;
+  background:rgba(18,18,16,.94);
+}
+/* rim light + inner top highlight on a child layer (never on the glass element itself) */
+.head:after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:1px;
+  background:linear-gradient(135deg,rgba(255,255,255,.36) 0%,rgba(255,255,255,.09) 32%,rgba(255,255,255,.04) 64%,rgba(255,255,255,.18) 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+}
+/* Tier 1 frosted */
+@supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){
+  .head:before{
+    background:rgba(18,18,16,.5);
+    -webkit-backdrop-filter:blur(14px) saturate(170%);
+    backdrop-filter:blur(14px) saturate(170%);
+  }
+  .head.scrolled:before{background:rgba(18,18,16,.58)}
+}
+/* Tier 2 lens: refraction at the edges, small blur, set by script */
+.head.is-refracting:before{backdrop-filter:var(--lens) blur(3px) saturate(165%);background:rgba(18,18,16,.48)}
+.head.is-refracting.scrolled:before{background:rgba(18,18,16,.56)}
+
+/* User preferences win over every tier */
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){
+  .head:before,.head.is-refracting:before,.head.scrolled:before{background:rgba(18,18,16,.97)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+}
+@media (prefers-contrast:more){.head:after{background:rgba(237,237,232,.45)}}
+
+/* Scroll-edge effect: content softly dissolves under the floating bar */
+.v2-edge{position:fixed;top:0;left:0;right:0;height:96px;z-index:39;pointer-events:none;
+  background:linear-gradient(to bottom,rgba(0,0,0,.85) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,0) 100%);
+  opacity:0;transition:opacity .4s}
+.v2-edge.on{opacity:1}
+
+/* Mobile: pill + solid menu panel (no glass on glass) */
+@media (max-width:900px){
+  .head{top:10px;width:calc(100% - 20px)}
+  .head .w{height:56px;padding:0 18px 0 20px}
+  .head .btn{display:none}
+  .nav{top:calc(100% + 10px);left:0;right:0;border:1px solid var(--line2);border-radius:22px;padding:10px 22px 16px;
+    background:rgba(14,14,12,.97);box-shadow:0 18px 50px rgba(0,0,0,.55)}
+}
+
+/* ---------- 5. Mobile hero tidy-up ---------- */
+@media (max-width:600px){
+  .cta-row{flex-direction:column;align-items:stretch}
+  .cta-row .btn{justify-content:center;height:48px;width:100%}
+  .facts{flex-direction:column;gap:0;margin-top:32px;border-top:1px solid var(--line)}
+  .facts .label{padding:12px 0;border-bottom:1px solid var(--line)}
+}
+
+/* ---------- preview badge (v2 only) ---------- */
+.v2-badge{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:2px;padding:4px;
+  background:rgba(14,14,12,.96);border:1px solid var(--line2);border-radius:999px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.v2-badge span,.v2-badge a{padding:8px 12px;border-radius:999px;color:var(--mute)}
+.v2-badge span{color:#000;background:var(--ink)}
+.v2-badge a:hover{color:var(--ink)}
+
+/* concentric control inside the pill (navigation layer: solid, rounded to match) */
+.head .btn{border-radius:999px;height:42px;padding:0 20px}

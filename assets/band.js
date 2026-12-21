@@ -1,23 +1,29 @@
 /* Canary — live point-cloud bands (WebGL). Particles are pre-sampled from the band's still image
-   (pts-*.js) and animated entirely in the vertex shader. Motion after board pins #18–22 and #33:
-   figures "boil" on a 12-frame / 480 ms loop at 25 fps; the AI figure and data streams drift and dissolve.
+   (pts-*.js) and animated entirely in the vertex shader: organic breathing and drift, a slow travelling swell on the
+   terrain, and a restrained pointer parallax (mouse only; off for ?rec=1).
    Threading: this one file runs twice. On the page it hands each band canvas to a Web Worker with
    transferControlToOffscreen(), so the WebGL context, shader link and particle upload never block the page
-   (the main thread only sends frame ticks while a band is near the viewport). Where workers or OffscreenCanvas
-   are missing, or ?rec=1 is used, the same renderer runs on the main thread exactly as before. */
+   (the main thread only sends frame ticks while a band is near the viewport, and each tick carries the pointer target).
+   Where workers or OffscreenCanvas are missing, or ?rec=1 is used, the same renderer runs on the main thread. */
 (function(){
 const IS_WORKER=typeof window==='undefined';
 const VS=`
 attribute vec2 a_p;attribute vec3 a_d; // d = lum, seed, type
 uniform vec2 u_res;uniform vec3 u_fit;uniform float u_t,u_dpr,u_sz,u_mode;uniform vec2 u_sun;uniform vec4 u_light; // light: x,y,size,alpha
-uniform vec2 u_hand;
+uniform vec2 u_hand,u_view;
 varying float v_a;varying float v_k;
 float h(float n){return fract(sin(n)*43758.5453);}
 void main(){
  float lum=a_d.x/255.,sd=a_d.y,ty=a_d.z;vec2 p=a_p;float a=.18+lum*.95;
- float fr=mod(floor(u_t*25.),12.); // 12-frame 480 ms boil loop (pins #18-20)
- vec2 j=vec2(h(sd*91.7+fr)-.5,h(sd*37.3+fr*1.7)-.5);
- float fl=.72+.28*h(sd*13.1+fr*3.1);
+ // Approximate relief from source luminance, with a wider depth range in loose dust.
+ float grain=h(sd*91.7);
+ float depth=.68*lum+.32*grain;
+ float dust=step(1.5,ty);
+ vec2 key=mix(vec2(.654,.26),vec2(.38,.195),u_mode);
+ vec2 delta=(p-key)*vec2(3.6,5.);
+ float light=1./(1.+dot(delta,delta));
+ float breath=sin(u_t*.82+p.x*6.-p.y*4.);
+ float drift=sin(sd*62.+u_t*(.55+grain));
  v_k=0.;
  if(ty>8.5){ // sun dot + glow
   p=u_sun;gl_PointSize=u_light.z*u_dpr*(ty>9.5?1.:5.5);v_a=u_light.w*(ty>9.5?1.:.22);v_k=ty>9.5?2.:1.;
@@ -35,9 +41,14 @@ void main(){
  } else if(ty>0.5){ // terrain: slow travelling swell (pins #16, #33)
   p.y+=sin(p.x*26.-u_t*1.1)*.0035+sin(p.x*61.+u_t*.7)*.0012;
  }
- p+=j*(1.2/u_fit.x);a*=fl;
+ // Keep the focal plane steady while the outer clouds move past it.
+ p+=u_view*(depth-.6)*(4.+dust*10.)/u_fit.x;
+ p.y+=breath*(.0008+.002*dust)+drift*(.00025+.001*dust);
+ p.x+=drift*(.00035+.0015*dust);
+ a*=(.57+.46*depth)*(.72+.5*light+.055*breath);
+ if(u_mode>.5)a*=1.-smoothstep(.535,.578,p.x);
  vec2 s=(u_fit.yz+p*u_fit.x)/u_res*2.-1.;gl_Position=vec4(s.x,-s.y,0.,1.);
- gl_PointSize=(.85+lum*1.25)*u_sz*u_dpr;v_a=clamp(a,0.,1.);
+ gl_PointSize=(.82+lum*1.25)*(.87+.24*depth+.08*light)*u_sz*u_dpr;v_a=clamp(a,0.,1.);
 }`;
 const FS=`precision mediump float;varying float v_a;varying float v_k;
 void main(){vec2 c=gl_PointCoord-.5;float d=length(c);
@@ -74,8 +85,16 @@ function makeRenderer(cv,gl,name,b64,mobile){
  const bp=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bp);gl.bufferData(gl.ARRAY_BUFFER,Q,gl.STATIC_DRAW);const lp=gl.getAttribLocation(pr,'a_p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
  const bd=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bd);gl.bufferData(gl.ARRAY_BUFFER,D,gl.STATIC_DRAW);const ld=gl.getAttribLocation(pr,'a_d');gl.enableVertexAttribArray(ld);gl.vertexAttribPointer(ld,3,gl.FLOAT,false,0,0);
  gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
- const U=k=>gl.getUniformLocation(pr,k);const u={res:U('u_res'),fit:U('u_fit'),t:U('u_t'),dpr:U('u_dpr'),sz:U('u_sz'),mode:U('u_mode'),sun:U('u_sun'),light:U('u_light'),hand:U('u_hand')};
- function draw(tms,rw,rh,d){
+ const U=k=>gl.getUniformLocation(pr,k);const u={res:U('u_res'),fit:U('u_fit'),t:U('u_t'),dpr:U('u_dpr'),sz:U('u_sz'),mode:U('u_mode'),sun:U('u_sun'),light:U('u_light'),hand:U('u_hand'),view:U('u_view')};
+ // Restrained pointer parallax. The pointer lives on the page: each tick carries its target (px,py), and the
+ // smoothing (320 ms ease, same as the visual branch) runs here, next to the uniform upload.
+ let vx=0,vy=0,last=0;
+ function draw(tms,rw,rh,d,px,py){
+  if(!rw||!rh)return;
+  const blend=1-Math.exp(-Math.min(60,Math.max(0,tms-last))/320);
+  last=tms;
+  vx+=((px||0)-vx)*blend;vy+=((py||0)-vy)*blend;
+  gl.uniform2f(u.view,vx,vy);
   const W=Math.round(rw*d),H=Math.round(rh*d);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
   gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
   const iw=16,ih=9,sc=Math.max(rw/iw,rh/ih),fw=iw*sc,fh=ih*sc;const ox=(rw-fw)*cfg.align,oy=(rh-fh)/2;
@@ -102,7 +121,7 @@ if(IS_WORKER){
   try{
    if(m.init){const gl=m.cv.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false,preserveDrawingBuffer:false});
     if(!gl)throw new Error('no webgl');R=makeRenderer(m.cv,gl,m.name,m.b64,m.mobile)}
-   R.draw(m.tms,m.rw,m.rh,m.d);
+   R.draw(m.tms,m.rw,m.rh,m.d,m.px,m.py);
    if(m.init)postMessage({ready:1});
    postMessage({done:1});
   }catch(err){postMessage({fail:String(err&&err.message||err)})}
@@ -116,6 +135,9 @@ const REC=/[?&]rec=1/.test(location.search);
 window.__canaryR=window.__canaryR||[];
 const WORKER_OK=!REC&&!!SRC&&typeof Worker==='function'&&typeof HTMLCanvasElement!=='undefined'&&'transferControlToOffscreen' in HTMLCanvasElement.prototype;
 const dpr=()=>Math.min(devicePixelRatio||1,1.5);
+// pointer target for the parallax: mouse only, and off for ?rec=1 so static captures stay deterministic
+let PX=0,PY=0;
+if(!REC&&!RM)addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){PX=e.clientX/innerWidth-.5;PY=e.clientY/innerHeight-.5}});
 
 // main-thread path: REC (static captures) and browsers without worker-hosted WebGL
 function mainInit(c,name,b64){
@@ -124,7 +146,7 @@ function mainInit(c,name,b64){
  const it={vis:true,c};new IntersectionObserver(e=>{it.vis=e[0].isIntersecting},{rootMargin:'100px'}).observe(c);
  const sz={w:0,h:0};const measure=()=>{const r=c.getBoundingClientRect();sz.w=r.width;sz.h=r.height};
  measure();if(!REC)new ResizeObserver(measure).observe(c);
- function draw(tms){if(REC)measure();R.draw(tms,sz.w,sz.h,dpr())}
+ function draw(tms){if(REC)measure();R.draw(tms,sz.w,sz.h,dpr(),PX,PY)}
  c.closest('.band').classList.add('live');
  const f={draw,it};window.__canaryR.push(f);
  if(!REC){const loop=t=>{if(it.vis)draw(t);requestAnimationFrame(loop)};requestAnimationFrame(loop)}else draw(0);
@@ -145,9 +167,9 @@ function workerInit(c,name,b64){
     // the canvas is now owned by the worker: swap in a fresh element and render it on the main thread
     const fresh=c.cloneNode(false);c.replaceWith(fresh);mainInit(fresh,name,b64)}};
  const oc=c.transferControlToOffscreen();
- w.postMessage({init:1,cv:oc,name,b64,mobile:innerWidth<700,tms:performance.now(),rw:it.rw,rh:it.rh,d:dpr()},[oc]);
+ w.postMessage({init:1,cv:oc,name,b64,mobile:innerWidth<700,tms:performance.now(),rw:it.rw,rh:it.rh,d:dpr(),px:PX,py:PY},[oc]);
  const loop=t=>{if(it.failed)return;
-  if(it.vis&&!it.busy){it.busy=true;w.postMessage({tms:t,rw:it.rw,rh:it.rh,d:dpr()})}
+  if(it.vis&&!it.busy){it.busy=true;w.postMessage({tms:t,rw:it.rw,rh:it.rh,d:dpr(),px:PX,py:PY})}
   requestAnimationFrame(loop)};
  requestAnimationFrame(loop);
 }

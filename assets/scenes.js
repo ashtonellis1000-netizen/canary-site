@@ -41,12 +41,24 @@ const S={
   if(ph<3){const q=ph/3,yy=H*.06+(impY-H*.06)*q*q;x.fillStyle=`rgba(${INK},${.45+.5*q})`;x.beginPath();x.arc(cxp,yy,2,0,7);x.fill();
    x.strokeStyle=`rgba(${INK},${.25*q})`;x.lineWidth=.6;x.beginPath();x.moveTo(cxp,yy-18*q);x.lineTo(cxp,yy);x.stroke()}
   const tr=ph-3;
-  for(let j=0;j<M;j++){const z=j/M,py=hor+Math.pow(z,1.3)*PH;for(let i=0;i<N;i++){const u=(i/(N-1)-.5)*(.5+z*1.6);const px=cxp+u*W*1.1;const dx=u*3.4,dz=(z-zc)*3.4;const r=Math.sqrt(dx*dx+dz*dz);
-   let h=Math.sin(r*2.4-t*.9)*2,b=0;
-   if(tr>0){const front=tr*.9;const w=Math.cos((r-front)*9)*Math.exp(-Math.pow((r-front)*2.4,2))*Math.exp(-tr*.5);h+=w*30*(.5+z);b=Math.abs(w)*1.1}
-   x.fillStyle=`rgba(${INK},${Math.min(1,.14+z*.6+b)})`;const s=.6+z*1.6;x.fillRect(px,py-h,s,s)}}},
+  x.fillStyle='rgb('+INK+')';
+  for(let j=0;j<M;j++){const z=j/M,py=hor+Math.pow(z,1.3)*PH;for(let i=0;i<N;i++){const u=(i/(N-1)-.5)*(.5+z*1.6);const px=cxp+u*W*1.1;if(px<-3||px>W)continue;const dx=u*3.4,dz=(z-zc)*3.4;const r=Math.sqrt(dx*dx+dz*dz);
+   let h=Math.sin(r*4.2-t*.72)*5,b=0;
+   if(tr>0){const front=tr*.9;const w=Math.cos((r-front)*9)*Math.exp(-Math.pow((r-front)*2.4,2))*Math.exp(-tr*.5);h+=w*ease(Math.min(1,tr*6))*34*(.5+z);b=Math.max(0,w)*1.35+Math.abs(w)*.35}
+   const key=1/(1+r*r*.86);
+   const shade=mob?.62:.28+.72*ease(cl((px/W-.26)/.34,0,1));
+   x.globalAlpha=cl((.1+z*.52+key*.48+h*.009+b)*shade,0,1)*ease(Math.min(1,z*5));
+   const s=.68+z*1.65+key*.32;
+   x.fillRect(px,py-h,s,s)
+  }}
+  x.globalAlpha=1},
  /* PRICING — #3: a warped grid with a pinch point that travels a slow path; 10 s loop. */
- warp(c,x,W,H,t){const n=26,cx=W*.68,cy=H*.5,S0=Math.min(W,H)*.75,ph=t/10*TAU;x.strokeStyle=`rgba(${INK},.28)`;x.lineWidth=.6;
+ warp(c,x,W,H,t){const n=26,cx=W*.68,cy=H*.5,S0=Math.min(W,H)*.75,ph=t/14*TAU;
+  const light=x.createRadialGradient(cx+S0*.23*Math.sin(ph),cy-S0*.12,0,cx,cy,S0*.76);
+  light.addColorStop(0,`rgba(${INK},.68)`);
+  light.addColorStop(.45,`rgba(${INK},.34)`);
+  light.addColorStop(1,`rgba(${INK},.025)`);
+  x.strokeStyle=light;x.lineWidth=.68;
   const px=Math.sin(ph)*.55,py=Math.sin(ph*2+.6)*.45,tw=.35*Math.sin(ph);
   const P=(u,v)=>{const dx=u-px,dy=v-py,g=Math.exp(-(dx*dx+dy*dy)*5);u-=dx*g*.45;v-=dy*g*.45;const r=Math.hypot(u,v),an=tw*(1-r*.5);const cu=Math.cos(an),su=Math.sin(an);const U=u*cu-v*su,V=u*su+v*cu;const f=1+.22*Math.cos(Math.atan2(V,U)*4+ph)*r;return[cx+U*S0*.5*f+mouse.x*16,cy+V*S0*.5*f+mouse.y*16]};
   for(let i=0;i<=n;i++){x.beginPath();for(let j=0;j<=n;j++){const p=P(i/n*2-1,j/n*2-1);j?x.lineTo(...p):x.moveTo(...p)}x.stroke();x.beginPath();for(let j=0;j<=n;j++){const p=P(j/n*2-1,i/n*2-1);j?x.lineTo(...p):x.moveTo(...p)}x.stroke()}
@@ -57,14 +69,14 @@ const S={
    x.strokeStyle=`rgba(${INK},${.08+w*.5*Math.min(1,500/r)})`;x.beginPath();x.moveTo(X,Y);x.lineTo(X+dx/r*l,Y+dy/r*l);x.stroke()}},
  /* CONTACT + CTA — #24: radial rays whose lengths flicker on a 6 s loop; #25 node ends. */
  burst(c,x,W,H,t,st){if(!st.r){const r=rnd(3);st.r=[...Array(120)].map(()=>[r()*TAU,r(),r(),r()])}const cx=W*(+c.dataset.cx||.5),cy=H/2,R=Math.min(W,H)*.42;
-  for(const[a0,k,j,s]of st.r){const a=a0+t*TAU/60;const w=.5+.5*Math.sin(TAU*t/6+s*30);const L=R*(.3+k*.55+w*.15);const ex=cx+Math.cos(a)*L,ey=cy+Math.sin(a)*L*.9;
-   x.strokeStyle=`rgba(${INK},${(.03+k*.1)*(.6+w*.6)})`;x.lineWidth=.6;x.beginPath();x.moveTo(cx,cy);x.lineTo(ex,ey);x.stroke();x.fillStyle=`rgba(${INK},${.25+k*.6*w})`;x.beginPath();x.arc(ex,ey,.8+j*1.6,0,7);x.fill()}
+  for(const[a0,k,j,s]of st.r){const a=a0+t*TAU/78+.035*Math.sin(t*.65+s*6);const w=.5+.5*Math.sin(TAU*t/6+s*30);const L=R*(.3+k*.55+w*.15);const ex=cx+Math.cos(a)*L,ey=cy+Math.sin(a)*L*.9;
+   x.strokeStyle=`rgba(${INK},${(.025+k*.16)*(.35+w*.7)*(.55+j*.6)})`;x.lineWidth=.6;x.beginPath();x.moveTo(cx,cy);x.lineTo(ex,ey);x.stroke();x.fillStyle=`rgba(${INK},${.12+j*.25+k*.55*w})`;x.beginPath();x.arc(ex,ey,.8+j*1.6,0,7);x.fill()}
   x.fillStyle=`rgba(${INK},.9)`;x.beginPath();x.arc(cx,cy,1.6,0,7);x.fill()},
  /* W.01 QUOTING — #7: plates step down a stair onto the stack, one step every 0.9 s. */
  plates(c,x,W,H,t){const st=W*.26,h=st*.32,cx=W*.6,cy=H*.74;const q=(t%.9)/.9,e=ease(q);x.lineWidth=.8;
   const plate=(px,py,a,wd)=>{x.globalAlpha=a;x.fillStyle='#000';x.strokeStyle=`rgb(${INK})`;x.beginPath();x.moveTo(px-wd,py);x.lineTo(px,py-wd*.32);x.lineTo(px+wd,py);x.lineTo(px,py+wd*.32);x.closePath();x.fill();x.stroke();x.beginPath();x.moveTo(px-wd,py);x.lineTo(px-wd,py+3);x.lineTo(px,py+wd*.32+3);x.lineTo(px+wd,py+3);x.lineTo(px+wd,py);x.stroke();x.globalAlpha=1};
-  for(let i=0;i<8;i++)plate(cx,cy-i*7,.8,st*.62);
-  const top=cy-8*7;for(let k=5;k>=0;k--){const s=k-e;const px=cx-s*W*.085,py=top-s*H*.11;const a=s<0?0:(k==5?1-e:1)*.9;if(s>=-0.01)plate(px,py,a*(s<.2?ease(cl(s/.2,0,1))*.6+.4:1),st*.5)}},
+  for(let i=0;i<8;i++)plate(cx,cy-i*7,.24+i*.09,st*.62);
+  const top=cy-8*7;for(let k=5;k>=0;k--){const s=k-e;const px=cx-s*W*.085,py=top-s*H*.11;const a=(k===5?1-e:1)*(.98-s*.12);if(s>=-0.01)plate(px,py,a*(s<.2?ease(cl(s/.2,0,1))*.6+.4:1),st*(.62-.04*s))}},
  /* W.02 FOLLOW-UP — #25: radial lines with end nodes turning in 3D; half turn per 4.84 s. */
  orbit(c,x,W,H,t,st){if(!st.v){const r=rnd(5);st.v=fib(70).map(p=>[...p,.55+r()*.45,r()])}const cx=W/2,cy=H/2,R=Math.min(W,H)*.4,a=t*Math.PI/4.84,ca=Math.cos(a),sa=Math.sin(a),b=.5,cb=Math.cos(b),sb=Math.sin(b);
   for(const[X,Y,Z,k,s]of st.v){let x1=X*ca-Z*sa,z1=X*sa+Z*ca,y1=Y*cb-z1*sb;z1=Y*sb+z1*cb;const d=(z1+1.3)/2.3,ex=cx+x1*R*k,ey=cy+y1*R*k;
@@ -79,7 +91,7 @@ const S={
  /* FOUNDER — #12 is a still pin: slow 24 s turn, thread boils at 25 fps like #18-20. */
  /* W.02 FOLLOW-UP — a lead dot, timed touchpoints along a line, ending at a person who is still pending. */
  followup(c,x,W,H,t){const L=9,ph=t%L,y=H*.52,x0=W*.14,x1=W*.86,N=4,T0=.9,TS=1.5;const xs=[...Array(N)].map((_,i)=>x0+(x1-x0)*i/(N-1));const tt=i=>T0+TS*i;
-  const out=ph>8?1-(ph-8):1;x.globalAlpha=cl(out,0,1);
+  const out=ph>8?1-(ph-8):1;x.globalAlpha=ease(Math.min(out,ph*2,1));
   for(let i=0;i<=48;i++){const px=x0+(x1-x0)*i/48;x.fillStyle=`rgba(${INK},.14)`;x.fillRect(px-.5,y-.5,1,1)}
   x.strokeStyle=`rgba(${INK},.16)`;x.lineWidth=.8;x.beginPath();x.moveTo(x0,y);x.lineTo(x1,y);x.stroke();
   const p=cl((ph-.5)/(tt(N-1)-.5+.2),0,1),px=x0+(x1-x0)*ease(p)*1;const head=Math.min(px,x1);
@@ -89,16 +101,16 @@ const S={
    if(i===0){x.fillStyle=`rgb(${INK})`;x.beginPath();x.arc(nx,y,4.5,0,7);x.fill();const q=(t%2.2)/2.2;x.strokeStyle=`rgba(${INK},${.4*(1-q)})`;x.beginPath();x.arc(nx,y,5+q*16,0,7);x.stroke()}
    else if(i<N-1){x.fillStyle='#000';x.strokeStyle=`rgba(${INK},${.3+.6*a})`;x.lineWidth=1;x.beginPath();x.arc(nx,y,5,0,7);x.fill();x.stroke();if(a>0){x.fillStyle=`rgba(${INK},${a})`;x.beginPath();x.arc(nx,y,2.4,0,7);x.fill();const q=cl((ph-tt(i))/1.2,0,1);x.strokeStyle=`rgba(${INK},${.5*(1-q)})`;x.beginPath();x.arc(nx,y,6+q*20,0,7);x.stroke()}}
    else{const s2=10,pu=a>=1?.55+.35*Math.sin((ph-tt(i))*2.4):.3+.25*a;x.strokeStyle=`rgba(${INK},${pu})`;x.lineWidth=1.1;x.strokeRect(nx-s2,y-s2,s2*2,s2*2);x.fillStyle=`rgba(${INK},${pu*.7})`;x.beginPath();x.arc(nx,y,2,0,7);x.fill()}}
-  if(p<1){const g=x.createRadialGradient(head,y,0,head,y,14);g.addColorStop(0,`rgba(${INK},.9)`);g.addColorStop(1,`rgba(${INK},0)`);x.fillStyle=g;x.beginPath();x.arc(head,y,14,0,7);x.fill()}
+  if(p<1){const g=x.createRadialGradient(head,y,0,head,y,14);g.addColorStop(0,`rgba(${INK},.9)`);g.addColorStop(.35,`rgba(${INK},.26)`);g.addColorStop(1,`rgba(${INK},0)`);x.fillStyle=g;x.beginPath();x.arc(head,y,14,0,7);x.fill()}
   x.globalAlpha=1},
  /* W.03 SCHEDULING HOLD — a week of dot slots; a request scans a few, then one slot is held for the reviewer. */
  calendar(c,x,W,H,t){const L=10,ph=t%L,cols=5,rows=5,cell=Math.min(W*.6/(cols-1),H*.62/(rows-1)),gx=W/2-cell*(cols-1)/2,gy=H/2-cell*(rows-1)/2+cell*.1;const pos=(i,j)=>[gx+i*cell,gy+j*cell];
-  const out=ph>9?1-(ph-9):1;x.globalAlpha=cl(out,0,1);
+  const out=ph>9?1-(ph-9):1;x.globalAlpha=ease(Math.min(out,ph*2,1));
   const way=[[3,2],[0,4],[4,3],[2,1],[0,2],[1,2]],T=[.7,1.6,2.5,3.4,4.3,5.2];
   let k=0;while(k<T.length-1&&ph>T[k+1])k++;let cur;if(ph<T[0])cur=pos(...way[0]);else if(k>=T.length-1||ph>=T[T.length-1])cur=pos(...way[way.length-1]);else{const f=ease(cl((ph-T[k])/(T[k+1]-T[k]),0,1)),a=pos(...way[k]),b=pos(...way[k+1]);cur=[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}
   const held=ph>5.5,hp=pos(1,2);
-  for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const[px,py]=pos(i,j);const near=Math.max(0,1-Math.hypot(px-cur[0],py-cur[1])/(cell*.9));const hd=held&&i===1&&j===2;
-   const base=j===0?.55:.24;x.fillStyle=`rgba(${INK},${hd?0:Math.min(1,base+near*.5)})`;x.beginPath();x.arc(px,py,(j===0?2.1:1.6)+near*1.2,0,7);x.fill()}
+  for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const[px,py]=pos(i,j);const near=Math.max(0,1-Math.hypot(px-cur[0],py-cur[1])/(cell*1.6));const hd=held&&i===1&&j===2;
+   const base=(j===0?.64:.38)-.025*((i-2)**2+j);x.fillStyle=`rgba(${INK},${hd?0:Math.min(1,base+near*.5)})`;x.beginPath();x.arc(px,py,(j===0?2.1:1.6)+near*1.2,0,7);x.fill()}
   x.strokeStyle=`rgba(${INK},.2)`;x.lineWidth=.7;x.beginPath();x.moveTo(gx-cell*.4,gy+cell*.5);x.lineTo(gx+cell*(cols-1)+cell*.4,gy+cell*.5);x.stroke();
   if(ph<5.6){x.strokeStyle=`rgba(${INK},.8)`;x.lineWidth=1;x.beginPath();x.arc(cur[0],cur[1],8,0,7);x.stroke()}
   if(held){const q=cl((ph-5.5)/.7,0,1),e=ease(q),sz=cell*.36*(1.5-.5*e),pu=.55+.3*Math.sin((ph-5.5)*2.2);x.strokeStyle=`rgba(${INK},${.18+.0*e})`;x.setLineDash([2,4]);x.beginPath();x.moveTo(hp[0],gy);x.lineTo(hp[0],hp[1]-sz);x.moveTo(gx-cell*.4,hp[1]);x.lineTo(hp[0]-sz,hp[1]);x.stroke();
@@ -162,10 +174,24 @@ const S={
   for(let j=0;j<=90;j++){const th=j/90*TAU,p=Pt(Math.cos(th)*rr,Math.sin(th)*rr);j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])}x.stroke()}
 };
 const items=[];
-document.querySelectorAll('canvas[data-scene]').forEach(c=>{const f=S[c.dataset.scene];if(!f)return;const x=c.getContext('2d');const it={c,x,f,st:{},vis:true};items.push(it);
- new IntersectionObserver(e=>{it.vis=e[0].isIntersecting}).observe(c)});
-function size(it){const r=it.c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);const w=Math.round(r.width*d),h=Math.round(r.height*d);if(it.c.width!==w||it.c.height!==h){it.c.width=w;it.c.height=h;it.st={}}return[r.width,r.height,d]}
-function render(tms,all){for(const it of items){if(!all&&!it.vis)continue;const[W,H,d]=size(it);it.x.setTransform(d,0,0,d,0,0);it.x.clearRect(0,0,W,H);it.f(it.c,it.x,W,H,tms/1000,it.st)}}
+document.querySelectorAll('canvas[data-scene]').forEach(c=>{const f=S[c.dataset.scene];if(!f)return;const x=c.getContext('2d');const it={c,x,f,st:{},vis:!RM,r:c.getBoundingClientRect()};items.push(it);
+ new ResizeObserver(([entry])=>{
+  it.r=entry.contentRect;
+  if(RM&&!REC)paint(it,4000);
+ }).observe(c);
+ new IntersectionObserver(e=>{
+  it.vis=e[0].isIntersecting;
+  if(RM&&!REC&&it.vis)paint(it,4000);
+ }).observe(c)});
+function size(it){const r=it.r,d=Math.min(devicePixelRatio||1,2);const w=Math.round(r.width*d),h=Math.round(r.height*d);if(it.c.width!==w||it.c.height!==h){it.c.width=w;it.c.height=h;it.st={}}return[r.width,r.height,d]}
+function paint(it,tms){
+ const [W,H,d]=size(it);
+ if(!W||!H)return;
+ it.x.setTransform(d,0,0,d,0,0);
+ it.x.clearRect(0,0,W,H);
+ it.f(it.c,it.x,W,H,tms/1000,it.st)
+}
+function render(tms,all){for(const it of items)if(all||it.vis)paint(it,tms)}
 window.__canaryStep=function(tms){render(tms,true);(window.__canaryR||[]).forEach(r=>r.draw(tms))};
 window.__canaryPerf={frames:0,ms:0};
 function frame(t){const a=performance.now();render(RM?4000:t);const p=window.__canaryPerf;p.frames++;p.ms+=performance.now()-a;if(!RM)requestAnimationFrame(frame)}

@@ -1,6 +1,4 @@
-/* Canary — live point-cloud bands (WebGL). Particles are pre-sampled from the band's still image
-   (pts-*.js) and animated entirely in the vertex shader. Motion after board pins #18–22 and #33:
-   figures "boil" on a 12-frame / 480 ms loop at 25 fps; the AI figure and data streams drift and dissolve. */
+/* Canary — point clouds sampled from pts-*.js, lit and animated in the vertex shader. */
 (function(){
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const REC=/[?&]rec=1/.test(location.search);
@@ -8,14 +6,20 @@ window.__canaryR=window.__canaryR||[];
 const VS=`
 attribute vec2 a_p;attribute vec3 a_d; // d = lum, seed, type
 uniform vec2 u_res;uniform vec3 u_fit;uniform float u_t,u_dpr,u_sz,u_mode;uniform vec2 u_sun;uniform vec4 u_light; // light: x,y,size,alpha
-uniform vec2 u_hand;
+uniform vec2 u_hand,u_view;
 varying float v_a;varying float v_k;
 float h(float n){return fract(sin(n)*43758.5453);}
 void main(){
  float lum=a_d.x/255.,sd=a_d.y,ty=a_d.z;vec2 p=a_p;float a=.18+lum*.95;
- float fr=mod(floor(u_t*25.),12.); // 12-frame 480 ms boil loop (pins #18-20)
- vec2 j=vec2(h(sd*91.7+fr)-.5,h(sd*37.3+fr*1.7)-.5);
- float fl=.72+.28*h(sd*13.1+fr*3.1);
+ // Approximate relief from source luminance, with a wider depth range in loose dust.
+ float grain=h(sd*91.7);
+ float depth=.68*lum+.32*grain;
+ float dust=step(1.5,ty);
+ vec2 key=mix(vec2(.654,.26),vec2(.38,.195),u_mode);
+ vec2 delta=(p-key)*vec2(3.6,5.);
+ float light=1./(1.+dot(delta,delta));
+ float breath=sin(u_t*.82+p.x*6.-p.y*4.);
+ float drift=sin(sd*62.+u_t*(.55+grain));
  v_k=0.;
  if(ty>8.5){ // sun dot + glow
   p=u_sun;gl_PointSize=u_light.z*u_dpr*(ty>9.5?1.:5.5);v_a=u_light.w*(ty>9.5?1.:.22);v_k=ty>9.5?2.:1.;
@@ -33,9 +37,14 @@ void main(){
  } else if(ty>0.5){ // terrain: slow travelling swell (pins #16, #33)
   p.y+=sin(p.x*26.-u_t*1.1)*.0035+sin(p.x*61.+u_t*.7)*.0012;
  }
- p+=j*(1.2/u_fit.x);a*=fl;
+ // Keep the focal plane steady while the outer clouds move past it.
+ p+=u_view*(depth-.6)*(4.+dust*10.)/u_fit.x;
+ p.y+=breath*(.0008+.002*dust)+drift*(.00025+.001*dust);
+ p.x+=drift*(.00035+.0015*dust);
+ a*=(.57+.46*depth)*(.72+.5*light+.055*breath);
+ if(u_mode>.5)a*=1.-smoothstep(.535,.578,p.x);
  vec2 s=(u_fit.yz+p*u_fit.x)/u_res*2.-1.;gl_Position=vec4(s.x,-s.y,0.,1.);
- gl_PointSize=(.85+lum*1.25)*u_sz*u_dpr;v_a=clamp(a,0.,1.);
+ gl_PointSize=(.82+lum*1.25)*(.87+.24*depth+.08*light)*u_sz*u_dpr;v_a=clamp(a,0.,1.);
 }`;
 const FS=`precision mediump float;varying float v_a;varying float v_k;
 void main(){vec2 c=gl_PointCoord-.5;float d=length(c);
@@ -64,13 +73,31 @@ function init(c){
  const bp=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bp);gl.bufferData(gl.ARRAY_BUFFER,Q,gl.STATIC_DRAW);const lp=gl.getAttribLocation(pr,'a_p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
  const bd=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bd);gl.bufferData(gl.ARRAY_BUFFER,D,gl.STATIC_DRAW);const ld=gl.getAttribLocation(pr,'a_d');gl.enableVertexAttribArray(ld);gl.vertexAttribPointer(ld,3,gl.FLOAT,false,0,0);
  gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
- const U=k=>gl.getUniformLocation(pr,k);const u={res:U('u_res'),fit:U('u_fit'),t:U('u_t'),dpr:U('u_dpr'),sz:U('u_sz'),mode:U('u_mode'),sun:U('u_sun'),light:U('u_light'),hand:U('u_hand')};
+ const U=k=>gl.getUniformLocation(pr,k);const u={res:U('u_res'),fit:U('u_fit'),t:U('u_t'),dpr:U('u_dpr'),sz:U('u_sz'),mode:U('u_mode'),sun:U('u_sun'),light:U('u_light'),hand:U('u_hand'),view:U('u_view')};
  const it={vis:true,c};new IntersectionObserver(e=>{it.vis=e[0].isIntersecting},{rootMargin:'100px'}).observe(c);
- function draw(tms){const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);const W=Math.round(r.width*d),H=Math.round(r.height*d);if(c.width!==W||c.height!==H){c.width=W;c.height=H}
+ let r=c.getBoundingClientRect();
+ new ResizeObserver(([entry])=>{
+  r=entry.contentRect;
+  if(REC)draw(last);
+ }).observe(c);
+ let tx=0,ty=0,vx=0,vy=0,last=0;
+ if(!REC)addEventListener('pointermove',e=>{
+  if(e.pointerType==='mouse'){
+   tx=e.clientX/innerWidth-.5;
+   ty=e.clientY/innerHeight-.5;
+  }
+ });
+ function draw(tms){
+  if(!r.width||!r.height)return;
+  const blend=1-Math.exp(-Math.min(60,Math.max(0,tms-last))/320);
+  last=tms;
+  vx+=(tx-vx)*blend;
+  vy+=(ty-vy)*blend;
+  gl.uniform2f(u.view,vx,vy);
+  const d=Math.min(devicePixelRatio||1,1.5);const W=Math.round(r.width*d),H=Math.round(r.height*d);if(c.width!==W||c.height!==H){c.width=W;c.height=H}
   gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
   const iw=16,ih=9,sc=Math.max(r.width/iw,r.height/ih),fw=iw*sc,fh=ih*sc;const ox=(r.width-fw)*cfg.align,oy=(r.height-fh)/2;
-  const t=tms/1000;gl.uniform2f(u.res,r.width,r.height);gl.uniform3f(u.fit,fw,ox,oy*(fw/fw));
-  // fit uses one scale for x and y: p is normalized to width for x and height for y, so pass separate via trick
+  const t=tms/1000;gl.uniform2f(u.res,r.width,r.height);
   gl.uniform3f(u.fit,fw,ox,oy);gl.uniform1f(u.t,t);gl.uniform1f(u.dpr,d);gl.uniform1f(u.sz,Math.max(1,fw/1280));gl.uniform1f(u.mode,cfg.mode);
   let sx,sy,sz=Math.max(5,fw*.0058),sa=1;
   if(cfg.mode===0){ // light: forms at the AI hand, crosses to the person, rests, fades. 8 s loop

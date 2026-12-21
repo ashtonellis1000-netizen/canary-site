@@ -41,10 +41,12 @@ const S={
   if(ph<3){const q=ph/3,yy=H*.06+(impY-H*.06)*q*q;x.fillStyle=`rgba(${INK},${.45+.5*q})`;x.beginPath();x.arc(cxp,yy,2,0,7);x.fill();
    x.strokeStyle=`rgba(${INK},${.25*q})`;x.lineWidth=.6;x.beginPath();x.moveTo(cxp,yy-18*q);x.lineTo(cxp,yy);x.stroke()}
   const tr=ph-3;
+  let fa=-1; // last dot alpha level: fillStyle is only re-assigned when it changes (calm frames: once per row, not per dot)
   for(let j=0;j<M;j++){const z=j/M,py=hor+Math.pow(z,1.3)*PH;for(let i=0;i<N;i++){const u=(i/(N-1)-.5)*(.5+z*1.6);const px=cxp+u*W*1.1;const dx=u*3.4,dz=(z-zc)*3.4;const r=Math.sqrt(dx*dx+dz*dz);
    let h=Math.sin(r*2.4-t*.9)*2,b=0;
    if(tr>0){const front=tr*.9;const w=Math.cos((r-front)*9)*Math.exp(-Math.pow((r-front)*2.4,2))*Math.exp(-tr*.5);h+=w*30*(.5+z);b=Math.abs(w)*1.1}
-   x.fillStyle=`rgba(${INK},${Math.min(1,.14+z*.6+b)})`;const s=.6+z*1.6;x.fillRect(px,py-h,s,s)}}},
+   const a8=Math.round(Math.min(1,.14+z*.6+b)*255);if(a8!==fa){x.fillStyle=`rgba(${INK},${a8/255})`;fa=a8} // the canvas keeps alpha in 8 bits: compare on that level
+   const s=.6+z*1.6;x.fillRect(px,py-h,s,s)}}},
  /* PRICING — #3: a warped grid with a pinch point that travels a slow path; 10 s loop. */
  warp(c,x,W,H,t){const n=26,cx=W*.68,cy=H*.5,S0=Math.min(W,H)*.75,ph=t/10*TAU;x.strokeStyle=`rgba(${INK},.28)`;x.lineWidth=.6;
   const px=Math.sin(ph)*.55,py=Math.sin(ph*2+.6)*.45,tw=.35*Math.sin(ph);
@@ -162,9 +164,11 @@ const S={
   for(let j=0;j<=90;j++){const th=j/90*TAU,p=Pt(Math.cos(th)*rr,Math.sin(th)*rr);j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])}x.stroke()}
 };
 const items=[];
-document.querySelectorAll('canvas[data-scene]').forEach(c=>{const f=S[c.dataset.scene];if(!f)return;const x=c.getContext('2d');const it={c,x,f,st:{},vis:true};items.push(it);
- new IntersectionObserver(e=>{it.vis=e[0].isIntersecting}).observe(c)});
-function size(it){const r=it.c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);const w=Math.round(r.width*d),h=Math.round(r.height*d);if(it.c.width!==w||it.c.height!==h){it.c.width=w;it.c.height=h;it.st={}}return[r.width,r.height,d]}
+document.querySelectorAll('canvas[data-scene]').forEach(c=>{const f=S[c.dataset.scene];if(!f)return;const x=c.getContext('2d');const it={c,x,f,st:{},vis:true,r:null};items.push(it);
+ new IntersectionObserver(e=>{it.vis=e[0].isIntersecting}).observe(c);
+ // CSS size is read from ResizeObserver, not from getBoundingClientRect() on every frame (that read forces layout)
+ new ResizeObserver(es=>{const b=es[0].contentRect;it.r=[b.width,b.height];if(RM)requestAnimationFrame(frame)}).observe(c)}); // reduced motion draws once: redraw after layout has the new size
+function size(it){if(!it.r){const r=it.c.getBoundingClientRect();it.r=[r.width,r.height]}const d=Math.min(devicePixelRatio||1,2);const w=Math.round(it.r[0]*d),h=Math.round(it.r[1]*d);if(it.c.width!==w||it.c.height!==h){it.c.width=w;it.c.height=h;it.st={}}return[it.r[0],it.r[1],d]}
 function render(tms,all){for(const it of items){if(!all&&!it.vis)continue;const[W,H,d]=size(it);it.x.setTransform(d,0,0,d,0,0);it.x.clearRect(0,0,W,H);it.f(it.c,it.x,W,H,tms/1000,it.st)}}
 window.__canaryStep=function(tms){render(tms,true);(window.__canaryR||[]).forEach(r=>r.draw(tms))};
 window.__canaryPerf={frames:0,ms:0};
@@ -172,7 +176,10 @@ function frame(t){const a=performance.now();render(RM?4000:t);const p=window.__c
 if(!REC){requestAnimationFrame(frame);if(RM)addEventListener('resize',()=>requestAnimationFrame(frame))}
 })();
 /* chrome: header state, menu, reveal, HUD clock */
-(function(){const h=document.querySelector('.head');const on=()=>h&&h.classList.toggle('scrolled',scrollY>40);addEventListener('scroll',on,{passive:true});on();
+(function(){const h=document.querySelector('.head');
+// header state comes from a 1px sentinel at y=40, not a scroll listener: reading scrollY forces a style+layout flush
+// (on every scroll event, and once at script time, where it blocked first paint)
+if(h){const s=document.createElement('div');s.setAttribute('aria-hidden','true');s.style.cssText='position:absolute;top:39px;left:0;width:1px;height:1px;visibility:hidden;pointer-events:none';document.body.appendChild(s);new IntersectionObserver(es=>h.classList.toggle('scrolled',!es[0].isIntersecting)).observe(s)}
 const t=document.querySelector('.menu-t'),n=document.querySelector('.nav');t&&t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);t.textContent=o?'CLOSE':'MENU'});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const ck=document.querySelectorAll('[data-clock]');const tick=()=>{const d=new Date(),p=v=>String(v).padStart(2,'0');ck.forEach(el=>el.textContent=`${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`)};tick();setInterval(tick,1000);

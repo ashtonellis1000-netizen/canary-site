@@ -1,6 +1,6 @@
 @font-face{font-family:"Schibsted";src:url(fonts/schibsted-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Schibsted";src:url(fonts/schibsted-latin-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-024F}
-@font-face{font-family:"GeistMono";src:url(fonts/GeistMono.ttf) format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"GeistMono";src:url(fonts/GeistMono.woff) format("woff"),url(fonts/GeistMono.ttf) format("truetype");font-weight:100 900;font-display:swap}
 :root{--bg:#000;--ink:#EDEDE8;--mute:#86867f;--dim:#4a4a46;--line:rgba(237,237,232,.12);--line2:rgba(237,237,232,.22);--sun:#EDD63B;
 --sans:"Schibsted",ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:"GeistMono",ui-monospace,SFMono-Regular,Menlo,monospace;--w:1320px}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}

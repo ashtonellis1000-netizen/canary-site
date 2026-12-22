@@ -13,7 +13,7 @@
   const GROK_BASE = 'https://grok.com/?q='; // Change this one line if Grok moves to a public Canary bot (and its fallback href in index.html).
 
   const PROMPT = `
-I'm checking out Canary, a company that helps businesses use AI well. Please read about Canary at https://canaryfirm.com and https://canaryfirm.com/llms.txt. Canary starts by teaching a team how to use AI on its real work, then learns how that work runs and builds the system around it. It offers three steps: Train (a team workshop, $3,000), Build (a system built around one part of the work, from $3,000), and Run (keeping it running, $350 a month).
+I'm checking out Canary, a company that helps businesses use AI well. Please read about Canary at https://canaryfirm.com and https://canaryfirm.com/llms.txt. Canary starts by teaching a team how to use AI on its real work, then learns how that work runs and builds the system around it. It offers three steps: Train (a team workshop, from $3,000), Build (a system built around one part of the work, from $3,000), and Run (keeping it running, from $350 a month).
 
 Then ask me one question at a time about my business and what repeats every week. Once you understand my situation, suggest where I could start and what Canary's Train, Build, or Run could do for me. If Canary isn't a good fit, tell me straight. Base what you say about Canary on its site, and don't invent clients or results. I may want to come back to this conversation later.
 `.trim();

@@ -24,7 +24,7 @@ Use a past example your team has permission to share. Remove client identifiers 
 
 > Draft a production brief with six fields. Give me the campaign goal and audience, the deliverables and formats, the source assets, the deadlines, the person who approves the work, and the open questions. For each commitment, quote the supporting line from the scope or notes. Mark anything missing as “needs confirmation.” Flag any conflict between what was discussed and what was approved.
 
-[Download the editable campaign brief template (Word)](https://canary-ai-automations-ashton.ashtonellis1000.chatgpt.site/resources/canary-campaign-brief-template.docx)
+[Download the editable campaign brief template (Word)](https://canaryfirm.com/resources/canary-campaign-brief-template.docx)
 
 [Microsoft’s guide to writing a Copilot prompt](https://support.microsoft.com/en-us/microsoft-365-copilot/write-a-great-prompt-in-microsoft-365-copilot)
 

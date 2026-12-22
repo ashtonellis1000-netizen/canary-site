@@ -59,15 +59,3 @@ N.09 · Interview
 ### What a Baltimore agency learned about AI adoption
 
 Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
-
-N.10 · Empty
-
-### Placeholder — next note
-
-Slot reserved. No content yet.
-
-N.11 · Empty
-
-### Placeholder — founding pilot write-up
-
-Published only after a pilot finishes and the client agrees.

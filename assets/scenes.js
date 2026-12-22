@@ -193,7 +193,6 @@ if(h){const s=document.createElement('div');s.setAttribute('aria-hidden','true')
 const t=document.querySelector('.menu-t'),n=document.querySelector('.nav');t&&t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o);t.textContent=o?'CLOSE':'MENU'});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const ck=document.querySelectorAll('[data-clock]');const tick=()=>{const d=new Date(),p=v=>String(v).padStart(2,'0');ck.forEach(el=>el.textContent=`${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`)};tick();setInterval(tick,1000);
-const f=document.querySelector('form[data-preview]');f&&f.addEventListener('submit',e=>{e.preventDefault();document.querySelector('.notice').classList.add('on')});
 })();
 /* contact prefill from ?service= and ?need= */
-(function(){const q=new URLSearchParams(location.search),f=document.querySelector('form[data-preview]');if(!f)return;const s=f.querySelector('#s'),p=f.querySelector('#p');if(s&&q.get('service')!==null&&[...s.options].some(o=>o.value===q.get('service')))s.value=q.get('service');if(p&&q.get('need'))p.value=q.get('need')})();
+(function(){const q=new URLSearchParams(location.search),f=document.querySelector('form[data-contact]');if(!f)return;const s=f.querySelector('#s'),p=f.querySelector('#p');if(s&&q.get('service')!==null&&[...s.options].some(o=>o.value===q.get('service')))s.value=q.get('service');if(p&&q.get('need'))p.value=q.get('need')})();

@@ -352,8 +352,8 @@ section{position:relative}
 @media (max-width:900px){.fbot{align-items:flex-start}}
 /* header Self-Check: small ghost pill beside "Book a free call" (and beside MENU on phones) */
 .head-cta{display:flex;align-items:center;gap:12px}
-.head .sc-link{display:inline-flex;align-items:center;height:28px;padding:0 11px;border:1px solid var(--line2);border-radius:999px;background:transparent;color:var(--mute);font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;transition:color .2s,border-color .2s}
-.head .sc-link:hover,.head .sc-link:focus-visible,.head .sc-link[aria-current]{color:var(--ink);border-color:var(--ink)}
+.head .sc-link{display:inline-flex;align-items:center;height:28px;padding:0 11px;border:1px solid rgba(237,214,59,.6);border-radius:999px;background:rgba(237,214,59,.08);color:var(--ink);font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;transition:color .2s,border-color .2s}
+.head .sc-link:hover,.head .sc-link:focus-visible{color:var(--ink);border-color:var(--sun);background:rgba(237,214,59,.16)}
 .head .sc-link:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
 @media (max-width:900px){.head-cta{margin-left:auto;margin-right:16px}.head .sc-link{height:26px;padding:0 10px}}
 .head .btn,.head-cta,.brand{flex:none}.head .btn{white-space:nowrap}

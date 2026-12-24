@@ -36,9 +36,9 @@ Each recommendation explains what could improve, what would need to be in place 
 
 ## Agree one scope and one price
 
-The workshop costs $3,000 for one team of up to 10 people. The fee includes the 30-minute briefing, tailored preparation around two work examples, the three-hour session, the training materials and a one-page readiness summary.
+The workshop costs $3,000 for one team of up to 10 people, or $4,000 for 11–20. The fee includes the 30-minute briefing, tailored preparation around two work examples, the three-hour session, the training materials and a one-page readiness summary.
 
-Different departments can share the session. Larger groups, separate classes, additional locations or specialist training receive a separate quote. We confirm the agenda, date and scope before booking. A $1,500 booking payment reserves the workshop and $1,500 is due on delivery. Software licenses, custom development and ongoing implementation are agreed separately.
+Different departments can share the session. Groups over 20, separate classes, additional locations or specialist training receive a separate quote. We confirm the agenda, date and scope before booking. For the $3,000 workshop, a $1,500 booking payment reserves the date and $1,500 is due on delivery. Software licenses, custom development and ongoing implementation are agreed separately.
 
 ## Decide what comes next
 

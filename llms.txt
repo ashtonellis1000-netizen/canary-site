@@ -28,11 +28,11 @@ Canary was founded by Ashton Ellis. The path is three steps: Train (a team works
 
 - Train the team (team workshop): $3,000. Up to 10 people · $4,000 for 11–20. AI use policy: $750.
 - Build a system: From $3,000. Scoped project fee. Fixed quote after the free discovery call.
-- Keep it running (Care): $350/month. First 3 months included with a build.
+- Keep it running: From $350/month, in three tiers. Care: $350/month. First 3 months included with a build, starting at go-live.
 - Operate: $1,000/month. Canary Operator: $3,000–4,000/month, a hands-on retainer.
 - AI Quick-Start: About $1,200. Remote · 90 minutes.
 - AI Review: $500. Credited toward builds of $3,000 or more.
-- Founding pilot: $2,000. 3 slots, in exchange for feedback and permission to write up the results as a case study.
+- Founding pilot: $2,000. 3 slots, a reduced price in exchange for honest feedback, good or bad. Publishing is a separate choice: we share results only if we both sign a separate release with the exact wording attached, and saying no does not change your price, any discount, or the work. Anything we publish will say you received a reduced pilot price in exchange for feedback.
 - Manufacturer training (PWQ Manufacturer Training Program): $10,000–12,000. Maryland manufacturers may qualify. Eligibility is decided by Maryland Commerce and reimbursement is not guaranteed.
 
 Software subscriptions and usage are billed separately.

@@ -331,3 +331,17 @@ section{position:relative}
   -webkit-mask-image: var(--fade);
   mask-image: var(--fade);
 }
+
+/* Social links: footer bar and About team */
+.fbot{align-items:center}
+.fsoc{display:flex;gap:24px}
+.fsoc a,.tlink a{padding:6px 0;transition:color .25s}
+.fsoc a:hover,.tlink a:hover{color:var(--ink)}
+.tlink{margin:0 0 28px}
+.team-links{display:flex;align-items:baseline;justify-content:space-between;gap:14px 32px;flex-wrap:wrap}
+.team-links p{margin:0}
+.names{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:16px;color:var(--mute)}
+.names a{color:var(--ink);border-bottom:1px solid var(--line2);transition:border-color .25s}
+.names a:hover{border-color:var(--ink)}
+.names .dot{color:var(--dim)}
+@media (max-width:900px){.fbot{align-items:flex-start}}

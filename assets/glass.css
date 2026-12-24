@@ -92,3 +92,5 @@
 .gl-switch a:hover{color:var(--ink)}
 .gl-switch a[aria-current]{color:#000;background:var(--ink)}
 @media (max-width:600px){.gl-switch{right:50%;transform:translateX(50%);bottom:12px}.gl-switch>span,.gl-switch .lg-long{display:none}.gl-switch a{padding:9px 14px}}
+/* Keep the footer links clear of the fixed preview switcher */
+@media (min-width:601px){.foot{padding-bottom:96px}}

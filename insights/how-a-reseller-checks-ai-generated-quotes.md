@@ -40,6 +40,6 @@ Ashton would ask how many minutes a salesperson spends preparing and checking a 
 
 ## About this interview
 
-Jack Rissling interviewed his supervisor. Ashton Ellis contributed the example and proposed measures. The workflow, costs and expectations are his supervisor’s account.
+Jack Rissling interviewed his supervisor. Ashton Ellis contributed the example and proposed measures. How the work gets done, the costs and the expectations are his supervisor’s account.
 
 ← All insights

@@ -14,15 +14,15 @@ Turn a recurring headache into a focused problem you can investigate, scope and 
 
 N.02 · Systems explained
 
-### Does this workflow actually need AI?
+### Does this task actually need AI?
 
 The difference between moving information and interpreting it.
 
-N.03 · Workflow examples
+N.03 · Task examples
 
 ### From a new inquiry to a clear next step.
 
-What a lead follow-up workflow does—and where the person comes in.
+What a lead follow-up system does—and where the person comes in.
 
 N.04 · AI training
 
@@ -58,4 +58,4 @@ N.09 · Interview
 
 ### What a Baltimore agency learned about AI adoption
 
-Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+Conrad Brake of Let’s Tap In on team training, AI in daily work and making better use of the tools a business already has.

@@ -16,7 +16,7 @@ Price: $3,000 · $4,000 for 11–20
 
 ### Build
 
-We learn how one workflow really runs, from your team's real tasks and materials, then build the system around it. A person on your team reviews the result.
+We learn how one task really runs, from your team's real work and materials, then build the system around it. A person on your team reviews the result.
 
 Price: From $3,000 · fixed quote
 
@@ -65,7 +65,7 @@ Example. A person checks the calendar before a time is offered.
 
 ## The system prepares the work. A person approves it.
 
-A person approves the draft before any reply, price, or appointment. The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow.
+A person approves the draft before any reply, price, or appointment. The scope names who reviews exceptions, where failed work waits, and how your team can pause the system.
 
 One founder. One path: train, build, run.
 

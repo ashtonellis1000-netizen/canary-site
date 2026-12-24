@@ -10,11 +10,11 @@ Canary learns how your business runs from your team's real tasks, examples and m
 
 01 · Work layer
 
-### Workflow design and build
+### System design and build
 
 Fix one stuck process first.
 
-We map how a recurring task is done today, then build the connected workflow with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
+We map how a recurring task is done today, then build the connected system with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
 
 02 · Work layer
 
@@ -46,7 +46,7 @@ A reviewer checks each build against the agreed tests, including failed steps an
 
 A person on your team reviews every result.
 
-The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow. The system prepares the work; a person approves it.
+The scope names who reviews exceptions, where failed work waits, and how your team can pause the system. The system prepares the work; a person approves it.
 
 06 · Enablers layer
 
@@ -71,9 +71,9 @@ S.02 · Build · From $3,000
 
 ### Build a system
 
-- What you get: Canary learns how the workflow really runs from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected workflows, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
+- What you get: Canary learns how the work really gets done from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected tasks, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
 - Starting at: From $3,000
-- Who it’s for: A workflow that needs a fixed quote.
+- Who it’s for: A task that needs a fixed quote.
 - [See full pricing](/pricing.md)
 
 S.03 · Run · From $350/month
@@ -133,7 +133,7 @@ Use business-owned accounts where the platform permits. The scope names the oper
 
 Maintenance coverage, service hours, response targets, and software charges are confirmed in writing.
 
-A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
+A project draws on the roles it needs: system design, integrations, AI systems, CRM, front end, and reliability.
 
 ## 06 · How we check the work
 

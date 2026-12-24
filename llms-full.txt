@@ -22,7 +22,7 @@ Price: $3,000 · $4,000 for 11–20
 
 ### Build
 
-We learn how one workflow really runs, from your team's real tasks and materials, then build the system around it. A person on your team reviews the result.
+We learn how one task really runs, from your team's real work and materials, then build the system around it. A person on your team reviews the result.
 
 Price: From $3,000 · fixed quote
 
@@ -71,7 +71,7 @@ Example. A person checks the calendar before a time is offered.
 
 ## The system prepares the work. A person approves it.
 
-A person approves the draft before any reply, price, or appointment. The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow.
+A person approves the draft before any reply, price, or appointment. The scope names who reviews exceptions, where failed work waits, and how your team can pause the system.
 
 One founder. One path: train, build, run.
 
@@ -95,11 +95,11 @@ Canary learns how your business runs from your team's real tasks, examples and m
 
 01 · Work layer
 
-### Workflow design and build
+### System design and build
 
 Fix one stuck process first.
 
-We map how a recurring task is done today, then build the connected workflow with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
+We map how a recurring task is done today, then build the connected system with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds start at $3,000.
 
 02 · Work layer
 
@@ -131,7 +131,7 @@ A reviewer checks each build against the agreed tests, including failed steps an
 
 A person on your team reviews every result.
 
-The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow. The system prepares the work; a person approves it.
+The scope names who reviews exceptions, where failed work waits, and how your team can pause the system. The system prepares the work; a person approves it.
 
 06 · Enablers layer
 
@@ -156,9 +156,9 @@ S.02 · Build · From $3,000
 
 ### Build a system
 
-- What you get: Canary learns how the workflow really runs from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected workflows, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
+- What you get: Canary learns how the work really gets done from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected tasks, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
 - Starting at: From $3,000
-- Who it’s for: A workflow that needs a fixed quote.
+- Who it’s for: A task that needs a fixed quote.
 - [See full pricing](/pricing.md)
 
 S.03 · Run · From $350/month
@@ -218,7 +218,15 @@ Use business-owned accounts where the platform permits. The scope names the oper
 
 Maintenance coverage, service hours, response targets, and software charges are confirmed in writing.
 
-A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
+A project draws on the roles it needs: system design, integrations, AI systems, CRM, front end, and reliability.
+
+## 06 · How we check the work
+
+Known answers first, a person on anything unclear.
+
+We test each system against examples from your own work where the right answer is already known, before it touches anything live. Independent checks have to agree before a result is accepted. Anything they disagree on, and anything risky, goes to a person on your team to decide. We write down what was checked and what was changed.
+
+[Read the research →](/research.md)
 
 ## Bring one stuck process.
 
@@ -251,8 +259,8 @@ T.02 · Build
 
 From $3,000
 
-- Who it’s for: A workflow that needs a fixed quote.
-- What you get: Canary learns how the workflow really runs from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected workflows, custom logic, or a broader system.
+- Who it’s for: A task that needs a fixed quote.
+- What you get: Canary learns how the work really gets done from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected tasks, custom logic, or a broader system.
 - Price: From $3,000. Free discovery call, then a fixed quote after scoping.
 - Options: Software subscriptions and usage are billed separately.
 
@@ -293,7 +301,7 @@ No. The written scope names who handles implementation, who reviews the result, 
 
 ### What if a step fails?
 
-The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow. Support hours and response arrangements are agreed in writing.
+The scope names who reviews exceptions, where failed work waits, and how your team can pause the system. Support hours and response arrangements are agreed in writing.
 
 ### Will it need AI?
 
@@ -309,7 +317,7 @@ Up to 10 people · $4,000 for 11–20. A team workshop with a published price. A
 
 ### Build a system, From $3,000
 
-Scoped project fee. Connected workflows, custom logic, or a broader system. The agreed scope determines the fixed quote.
+Scoped project fee. Connected tasks, custom logic, or a broader system. The agreed scope determines the fixed quote.
 
 ### Keep it running (Care), $350/month
 
@@ -347,15 +355,7 @@ A usable handover Use business-owned accounts where the platform permits. The sc
 
 An agreed support plan Maintenance coverage, service hours, response targets, and software charges are confirmed in writing.
 
-A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
-
-## 06 · How we check the work
-
-Known answers first, a person on anything unclear.
-
-We test each system against examples from your own work where the right answer is already known, before it touches anything live. Independent checks have to agree before a result is accepted. Anything they disagree on, and anything risky, goes to a person on your team to decide. We write down what was checked and what was changed.
-
-[Read the research →](/research.md)
+A project draws on the roles it needs: system design, integrations, AI systems, CRM, front end, and reliability.
 
 ## Bring one stuck process.
 
@@ -421,15 +421,15 @@ Turn a recurring headache into a focused problem you can investigate, scope and 
 
 N.02 · Systems explained
 
-### Does this workflow actually need AI?
+### Does this task actually need AI?
 
 The difference between moving information and interpreting it.
 
-N.03 · Workflow examples
+N.03 · Task examples
 
 ### From a new inquiry to a clear next step.
 
-What a lead follow-up workflow does—and where the person comes in.
+What a lead follow-up system does—and where the person comes in.
 
 N.04 · AI training
 
@@ -465,7 +465,7 @@ N.09 · Interview
 
 ### What a Baltimore agency learned about AI adoption
 
-Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+Conrad Brake of Let’s Tap In on team training, AI in daily work and making better use of the tools a business already has.
 
 ---
 
@@ -485,7 +485,7 @@ A useful solution starts with a specific problem. Find where work gets stuck, un
 
 Consider a service inquiry. It arrives through a website, lands in an inbox, gets copied into a customer record, and eventually reaches the person who can respond. The opportunity is the gap between those steps.
 
-Choose one transition: a completed form becoming a record assigned to a person. Write down what starts it, which details must move, and what a correct result looks like. “Make sales more efficient” is a goal. “Create one assigned record for each valid inquiry” is a workflow.
+Choose one transition: a completed form becoming a record assigned to a person. Write down what starts it, which details must move, and what a correct result looks like. “Make sales more efficient” is a goal. “Create one assigned record for each valid inquiry” is a task.
 
 ## Make the input less ambiguous.
 
@@ -503,9 +503,9 @@ For illustration: 30 handoffs at four minutes each represent two hours of manual
 
 ## Try the cases that do not fit.
 
-A good demo handles the ideal inquiry. A useful workflow also handles a repeated submission, an empty message, and a tool that is temporarily unavailable. Decide whether each case should be retried, skipped, or sent to a person.
+A good demo handles the ideal inquiry. A useful system also handles a repeated submission, an empty message, and a tool that is temporarily unavailable. Decide whether each case should be retried, skipped, or sent to a person.
 
-Run the workflow alongside the existing process first. Check the results before allowing it to change live records. Expand its role only when its behavior is understandable and someone owns the exceptions.
+First, run the system alongside how the work gets done today. Check the results before allowing it to change live records. Expand its role only when its behavior is understandable and someone owns the exceptions.
 
 ## Your starting brief.
 
@@ -521,7 +521,7 @@ Source: /insights/does-it-need-ai.md
 
 Insights · N.02 · Systems explained
 
-# Does this workflow actually need AI?
+# Does this task actually need AI?
 
 The difference between moving information and interpreting it.
 
@@ -539,15 +539,15 @@ There is little reason to ask a language model to interpret a field that has an 
 
 A free-text message is different. Someone might describe the same service in several ways, include unrelated context, or ask two questions in one paragraph. An AI step can help propose a category or prepare a summary.
 
-The distinction is practical: an integration moves information between tools; an AI model interprets or generates information. A single workflow can use both, but they solve different parts of the problem.
+The distinction is practical: an integration moves information between tools; an AI model interprets or generates information. A single system can use both, but they solve different parts of the problem.
 
-> An integration is the connection. AI is an optional step inside the workflow.
+> An integration is the connection. AI is an optional step inside the system.
 
 ## Separate a suggestion from an action.
 
 Suppose a model suggests that a message belongs with the support team. Validate the output against an allowed set of categories. Keep the original message available so a reviewer can check what was inferred.
 
-A model’s answer should not automatically become permission to send a message, alter an account, or make a commitment. Define the actions the workflow may take and which ones need approval.
+A model’s answer should not automatically become permission to send a message, alter an account, or make a commitment. Define the actions the system may take and which ones need approval.
 
 ## Ask a builder to explain the boundary.
 
@@ -561,11 +561,11 @@ A clear explanation should identify a trigger, an input, a transformation, and a
 
 Source: /insights/inquiry-to-next-step.md
 
-Insights · N.03 · Workflow examples
+Insights · N.03 · Task examples
 
 # From a new inquiry to a clear next step.
 
-What a lead follow-up workflow does—and where the person comes in.
+What a lead follow-up system does—and where the person comes in.
 
 By Ashton Ellis · 3 min read
 
@@ -573,9 +573,9 @@ By Ashton Ellis · 3 min read
 
 ## 1. Receive the inquiry.
 
-A customer fills in a form or reaches an agreed inquiry channel. In this example, the details enter a workflow that prepares them for the person responsible for follow-up.
+A customer fills in a form or reaches an agreed inquiry channel. In this example, the details enter a system that prepares them for the person responsible for follow-up.
 
-The workflow checks the required fields, checks for duplicates, and keeps the customer’s original message available alongside any proposed summary.
+The system checks the required fields, checks for duplicates, and keeps the customer’s original message available alongside any proposed summary.
 
 - Form submitted
 - Details checked
@@ -583,13 +583,13 @@ The workflow checks the required fields, checks for duplicates, and keeps the cu
 
 ## 2. Prepare the context.
 
-The workflow creates or updates a lead record in the agreed customer system. If the message needs interpretation, an AI step may propose a short summary and a service category.
+The system creates or updates a lead record in the agreed customer system. If the message needs interpretation, an AI step may propose a short summary and a service category.
 
 Use approved information when preparing a response. If pricing or availability is unknown, the draft should leave that question for the team. It should not invent an answer to make the message sound complete.
 
 ## 3. Put a person at the decision point.
 
-The assigned team member receives the original inquiry, relevant context, and a proposed reply. They edit, approve, or reject it. In this example, the workflow does not contact the customer before approval.
+The assigned team member receives the original inquiry, relevant context, and a proposed reply. They edit, approve, or reject it. In this example, the system does not contact the customer before approval.
 
 That boundary matters. Preparing a draft and sending a reply are separate actions. Decide explicitly which actions are allowed, who can approve them, and what should happen when no one responds.
 
@@ -599,7 +599,7 @@ That boundary matters. Preparing a draft and sending a reply are separate action
 
 If the customer system is unavailable, the inquiry needs a visible place to wait. If a retry runs, it should not create another copy of the same lead. If a message cannot be interpreted, send the original to a named person.
 
-Keep a record of what happened and notify the owner when an action fails. A quiet failure is difficult to spot when everyone assumes the workflow is running.
+Keep a record of what happened and notify the owner when an action fails. A quiet failure is difficult to spot when everyone assumes the system is running.
 
 ## 5. Check the outcome.
 
@@ -657,7 +657,7 @@ Different departments can share the session. Groups over 20, separate classes, a
 
 ## Decide what comes next
 
-Your team keeps the materials and readiness summary. You can apply the recommendations internally, ask for further training or discuss a workflow build with Canary.
+Your team keeps the materials and readiness summary. You can apply the recommendations internally, ask for further training or discuss a system build with Canary.
 
 The next conversation should follow what your team learned and which change would be useful. A clear starting point might be better instructions for a recurring task, more consistent information or a small connection between tools.
 
@@ -829,7 +829,7 @@ Ashton would ask how many minutes a salesperson spends preparing and checking a 
 
 ## About this interview
 
-Jack Rissling interviewed his supervisor. Ashton Ellis contributed the example and proposed measures. The workflow, costs and expectations are his supervisor’s account.
+Jack Rissling interviewed his supervisor. Ashton Ellis contributed the example and proposed measures. How the work gets done, the costs and the expectations are his supervisor’s account.
 
 ← All insights
 
@@ -841,7 +841,7 @@ Insights · N.09 · Interview
 
 # What a Baltimore agency learned about AI adoption
 
-Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+Conrad Brake of Let’s Tap In on team training, AI in daily work and making better use of the tools a business already has.
 
 Written by Canary · 4 min read
 
@@ -1045,7 +1045,7 @@ A small business rarely has dozens of systems, and it should not need a four-mod
 
 In a Canary engagement this shows up as written tests agreed during scoping, a review step that your team approves, and a handover that names who checks what. The amount of checking is set to the stakes: a wrong value in a marketing list is not a wrong value in a tax filing. What is used on any project is stated in the written scope, and we do not promise an error rate we have not measured.
 
-← Back to services   Talk to us about a workflow
+← Back to services   Talk to us about a task
 
 ---
 

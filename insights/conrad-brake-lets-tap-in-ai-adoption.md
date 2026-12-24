@@ -2,7 +2,7 @@ Insights · N.09 · Interview
 
 # What a Baltimore agency learned about AI adoption
 
-Conrad Brake of Let’s Tap In on team training, practical workflows and making better use of the tools a business already has.
+Conrad Brake of Let’s Tap In on team training, AI in daily work and making better use of the tools a business already has.
 
 Written by Canary · 4 min read
 

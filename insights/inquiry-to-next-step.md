@@ -1,8 +1,8 @@
-Insights · N.03 · Workflow examples
+Insights · N.03 · Task examples
 
 # From a new inquiry to a clear next step.
 
-What a lead follow-up workflow does—and where the person comes in.
+What a lead follow-up system does—and where the person comes in.
 
 By Ashton Ellis · 3 min read
 
@@ -10,9 +10,9 @@ By Ashton Ellis · 3 min read
 
 ## 1. Receive the inquiry.
 
-A customer fills in a form or reaches an agreed inquiry channel. In this example, the details enter a workflow that prepares them for the person responsible for follow-up.
+A customer fills in a form or reaches an agreed inquiry channel. In this example, the details enter a system that prepares them for the person responsible for follow-up.
 
-The workflow checks the required fields, checks for duplicates, and keeps the customer’s original message available alongside any proposed summary.
+The system checks the required fields, checks for duplicates, and keeps the customer’s original message available alongside any proposed summary.
 
 - Form submitted
 - Details checked
@@ -20,13 +20,13 @@ The workflow checks the required fields, checks for duplicates, and keeps the cu
 
 ## 2. Prepare the context.
 
-The workflow creates or updates a lead record in the agreed customer system. If the message needs interpretation, an AI step may propose a short summary and a service category.
+The system creates or updates a lead record in the agreed customer system. If the message needs interpretation, an AI step may propose a short summary and a service category.
 
 Use approved information when preparing a response. If pricing or availability is unknown, the draft should leave that question for the team. It should not invent an answer to make the message sound complete.
 
 ## 3. Put a person at the decision point.
 
-The assigned team member receives the original inquiry, relevant context, and a proposed reply. They edit, approve, or reject it. In this example, the workflow does not contact the customer before approval.
+The assigned team member receives the original inquiry, relevant context, and a proposed reply. They edit, approve, or reject it. In this example, the system does not contact the customer before approval.
 
 That boundary matters. Preparing a draft and sending a reply are separate actions. Decide explicitly which actions are allowed, who can approve them, and what should happen when no one responds.
 
@@ -36,7 +36,7 @@ That boundary matters. Preparing a draft and sending a reply are separate action
 
 If the customer system is unavailable, the inquiry needs a visible place to wait. If a retry runs, it should not create another copy of the same lead. If a message cannot be interpreted, send the original to a named person.
 
-Keep a record of what happened and notify the owner when an action fails. A quiet failure is difficult to spot when everyone assumes the workflow is running.
+Keep a record of what happened and notify the owner when an action fails. A quiet failure is difficult to spot when everyone assumes the system is running.
 
 ## 5. Check the outcome.
 

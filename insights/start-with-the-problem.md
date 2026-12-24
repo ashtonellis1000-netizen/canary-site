@@ -12,7 +12,7 @@ A useful solution starts with a specific problem. Find where work gets stuck, un
 
 Consider a service inquiry. It arrives through a website, lands in an inbox, gets copied into a customer record, and eventually reaches the person who can respond. The opportunity is the gap between those steps.
 
-Choose one transition: a completed form becoming a record assigned to a person. Write down what starts it, which details must move, and what a correct result looks like. “Make sales more efficient” is a goal. “Create one assigned record for each valid inquiry” is a workflow.
+Choose one transition: a completed form becoming a record assigned to a person. Write down what starts it, which details must move, and what a correct result looks like. “Make sales more efficient” is a goal. “Create one assigned record for each valid inquiry” is a task.
 
 ## Make the input less ambiguous.
 
@@ -30,9 +30,9 @@ For illustration: 30 handoffs at four minutes each represent two hours of manual
 
 ## Try the cases that do not fit.
 
-A good demo handles the ideal inquiry. A useful workflow also handles a repeated submission, an empty message, and a tool that is temporarily unavailable. Decide whether each case should be retried, skipped, or sent to a person.
+A good demo handles the ideal inquiry. A useful system also handles a repeated submission, an empty message, and a tool that is temporarily unavailable. Decide whether each case should be retried, skipped, or sent to a person.
 
-Run the workflow alongside the existing process first. Check the results before allowing it to change live records. Expand its role only when its behavior is understandable and someone owns the exceptions.
+First, run the system alongside how the work gets done today. Check the results before allowing it to change live records. Expand its role only when its behavior is understandable and someone owns the exceptions.
 
 ## Your starting brief.
 

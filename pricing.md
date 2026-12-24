@@ -21,8 +21,8 @@ T.02 · Build
 
 From $3,000
 
-- Who it’s for: A workflow that needs a fixed quote.
-- What you get: Canary learns how the workflow really runs from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected workflows, custom logic, or a broader system.
+- Who it’s for: A task that needs a fixed quote.
+- What you get: Canary learns how the work really gets done from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected tasks, custom logic, or a broader system.
 - Price: From $3,000. Free discovery call, then a fixed quote after scoping.
 - Options: Software subscriptions and usage are billed separately.
 
@@ -63,7 +63,7 @@ No. The written scope names who handles implementation, who reviews the result, 
 
 ### What if a step fails?
 
-The scope names who reviews exceptions, where failed work waits, and how your team can pause the workflow. Support hours and response arrangements are agreed in writing.
+The scope names who reviews exceptions, where failed work waits, and how your team can pause the system. Support hours and response arrangements are agreed in writing.
 
 ### Will it need AI?
 
@@ -79,7 +79,7 @@ Up to 10 people · $4,000 for 11–20. A team workshop with a published price. A
 
 ### Build a system, From $3,000
 
-Scoped project fee. Connected workflows, custom logic, or a broader system. The agreed scope determines the fixed quote.
+Scoped project fee. Connected tasks, custom logic, or a broader system. The agreed scope determines the fixed quote.
 
 ### Keep it running (Care), $350/month
 
@@ -117,7 +117,7 @@ A usable handover Use business-owned accounts where the platform permits. The sc
 
 An agreed support plan Maintenance coverage, service hours, response targets, and software charges are confirmed in writing.
 
-A project draws on the roles it needs: workflow, integrations, AI systems, CRM, front end, and reliability.
+A project draws on the roles it needs: system design, integrations, AI systems, CRM, front end, and reliability.
 
 ## Bring one stuck process.
 

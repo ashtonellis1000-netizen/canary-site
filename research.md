@@ -140,4 +140,4 @@ A small business rarely has dozens of systems, and it should not need a four-mod
 
 In a Canary engagement this shows up as written tests agreed during scoping, a review step that your team approves, and a handover that names who checks what. The amount of checking is set to the stakes: a wrong value in a marketing list is not a wrong value in a tax filing. What is used on any project is stated in the written scope, and we do not promise an error rate we have not measured.
 
-← Back to services   Talk to us about a workflow
+← Back to services   Talk to us about a task

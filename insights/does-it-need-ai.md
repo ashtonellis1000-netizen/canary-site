@@ -1,6 +1,6 @@
 Insights · N.02 · Systems explained
 
-# Does this workflow actually need AI?
+# Does this task actually need AI?
 
 The difference between moving information and interpreting it.
 
@@ -18,15 +18,15 @@ There is little reason to ask a language model to interpret a field that has an 
 
 A free-text message is different. Someone might describe the same service in several ways, include unrelated context, or ask two questions in one paragraph. An AI step can help propose a category or prepare a summary.
 
-The distinction is practical: an integration moves information between tools; an AI model interprets or generates information. A single workflow can use both, but they solve different parts of the problem.
+The distinction is practical: an integration moves information between tools; an AI model interprets or generates information. A single system can use both, but they solve different parts of the problem.
 
-> An integration is the connection. AI is an optional step inside the workflow.
+> An integration is the connection. AI is an optional step inside the system.
 
 ## Separate a suggestion from an action.
 
 Suppose a model suggests that a message belongs with the support team. Validate the output against an allowed set of categories. Keep the original message available so a reviewer can check what was inferred.
 
-A model’s answer should not automatically become permission to send a message, alter an account, or make a commitment. Define the actions the workflow may take and which ones need approval.
+A model’s answer should not automatically become permission to send a message, alter an account, or make a commitment. Define the actions the system may take and which ones need approval.
 
 ## Ask a builder to explain the boundary.
 

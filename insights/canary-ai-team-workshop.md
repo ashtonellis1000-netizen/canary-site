@@ -42,7 +42,7 @@ Different departments can share the session. Groups over 20, separate classes, a
 
 ## Decide what comes next
 
-Your team keeps the materials and readiness summary. You can apply the recommendations internally, ask for further training or discuss a workflow build with Canary.
+Your team keeps the materials and readiness summary. You can apply the recommendations internally, ask for further training or discuss a system build with Canary.
 
 The next conversation should follow what your team learned and which change would be useful. A clear starting point might be better instructions for a recurring task, more consistent information or a small connection between tools.
 

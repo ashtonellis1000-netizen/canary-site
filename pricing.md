@@ -39,7 +39,7 @@ From $350/month
   - Canary Operator, $3,000–4,000/month: A hands-on retainer with a dedicated point of contact and regular working sessions, for teams that want ongoing Canary involvement.
 - Options: Software and usage are separate.
 
-Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · AI Review, $500 (credited toward builds of $3,000 or more) · Founding pilot, $2,000 (3 slots) · Manufacturer training, $10,000–12,000.
+Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · AI Review, $500 (credited toward a workshop or build of $3,000 or more) · Manufacturer training, $10,000–12,000.
 
 Software subscriptions and usage are billed separately.
 
@@ -55,7 +55,7 @@ Bring one specific problem. The first discovery call is free. A clear engagement
 
 ### Do I need the $500 review first?
 
-No. A clear engagement can move from the free call to a fixed quote. The review fee can be credited toward a build of $3,000 or more. It does not apply to software, usage, or monthly support.
+No. A clear engagement can move from the free call to a fixed quote. The review fee is credited toward a workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
 
 ### Do I need to be technical?
 
@@ -83,7 +83,7 @@ Scoped project fee. Connected workflows, custom logic, or a broader system. The 
 
 ### Keep it running (Care), $350/month
 
-First 3 months included with a build. Ongoing care for an agreed system. The first 3 months are included with a build. Software and usage are separate.
+First 3 months included with a build. Ongoing care for an agreed system. The included months start at go-live. When they end, support ends unless you sign a paid plan. Software and usage are separate.
 
 ### Canary Operator, $3,000–4,000/month
 
@@ -99,11 +99,7 @@ Remote · 90 minutes. A short remote session for a smaller team that wants a pra
 
 ### AI Review, $500
 
-Credited toward builds of $3,000 or more. A written diagnosis and plan when the problem needs more than the free call. The fee is credited toward one build of $3,000 or more. It does not apply to software, usage, or monthly support.
-
-### Founding pilot, $2,000
-
-3 slots. Three founding pilots at $2,000, in exchange for feedback and permission to write up the results as a case study.
+Credited toward a workshop or build of $3,000 or more. A written diagnosis and plan when the problem needs more than the free call. The fee is credited toward one workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
 
 ### PWQ Manufacturer Training Program, $10,000–12,000
 

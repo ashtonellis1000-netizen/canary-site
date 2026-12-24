@@ -24,7 +24,7 @@ Price: From $3,000 · fixed quote
 
 We keep it running and review results each month.
 
-Price: $350/month · 3 months with a build
+Price: From $350/month · first 3 months of Care included with a build
 
 Prices are published starting prices. See every price
 

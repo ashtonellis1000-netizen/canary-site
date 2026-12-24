@@ -322,15 +322,20 @@ section{position:relative}
 /* Social links: footer bar and About team */
 .fbot{align-items:center}
 .fsoc{display:flex;gap:24px}
-.fsoc a,.tlink a{padding:6px 0;transition:color .25s}
-.fsoc a:hover,.tlink a:hover{color:var(--ink)}
-.tlink{margin:0 0 28px}
-.team-links{display:flex;align-items:baseline;justify-content:space-between;gap:14px 32px;flex-wrap:wrap}
-.team-links p{margin:0}
-.names{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:16px;color:var(--mute)}
-.names a{color:var(--ink);border-bottom:1px solid var(--line2);transition:border-color .25s}
-.names a:hover{border-color:var(--ink)}
-.names .dot{color:var(--dim)}
+.fsoc a{padding:6px 0;transition:color .25s}
+.fsoc a:hover{color:var(--ink)}
+/* team: name + LinkedIn button */
+.person-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:22px 0 14px}
+.person-head .h2{margin:0}
+.li-btn{display:inline-flex;align-items:center;gap:9px;flex:none;height:38px;padding:0 15px;background:rgba(237,237,232,.07);color:var(--ink);font-family:var(--mono);font-size:12px;line-height:1;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(237,237,232,.45);border-radius:2px;transition:background-color .25s,color .25s,border-color .25s}
+.li-ico{width:16px;height:16px;flex:none}
+.li-btn:hover,.li-btn:focus-visible{color:var(--sun);border-color:var(--sun);background:rgba(237,214,59,.07)}
+.li-btn:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+/* compact profile (no artwork or bio yet): name sits on the .founder text column */
+.team-row{display:grid;grid-template-columns:5fr 7fr;gap:60px}
+.team-row-id{grid-column:2}
+.team-row-id .label{margin:0}
+@media (max-width:900px){.team-row{grid-template-columns:1fr}.team-row-id{grid-column:1}}
 @media (max-width:900px){.fbot{align-items:flex-start}}
 /* Keep the footer links clear of the fixed v2 preview switch */
 @media (min-width:901px){.foot{padding-bottom:96px}}

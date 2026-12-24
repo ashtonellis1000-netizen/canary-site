@@ -24,7 +24,11 @@ Jack Rissling built custom software to help clients improve their daily operatio
 
 Jack partnered with Ashton to bring that experience to Canary’s technical design and development. His cybersecurity background shapes his focus on security, maintainability, and room to grow, with systems designed to support how a business works today and adapt as its needs change.
 
-Connect on LinkedIn: [Ashton Ellis](https://www.linkedin.com/in/ashton-ellis-10128b331) · [Jack Rissling](https://www.linkedin.com/in/jack-rissling-78a425303) · [Bryce Graves](https://www.linkedin.com/in/bryce-graves-462b373a2)
+## Bryce Graves
+
+Sales Lead
+
+[LinkedIn](https://www.linkedin.com/in/bryce-graves-462b373a2)
 
 ## Bring one stuck process.
 

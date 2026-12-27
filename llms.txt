@@ -1,8 +1,8 @@
 # Canary
 
-> We educate your employees for today and for tomorrow. Canary trains your team on its real work, then learns how that work runs and builds the system around it. Start with the AI Evaluation, $350. Workshops from $3,000. Builds priced to scope. Care $350 a month. Free discovery call.
+> We educate your employees for today and for tomorrow. Canary trains your team on its real work, then learns how that work runs and builds the system around it. Start with the AI Evaluation, $500 one-time. Workshops from $3,000. Builds priced to scope. Care $350 a month. Free discovery call.
 
-Canary was founded by Ashton Ellis. The starting offer is the AI Evaluation ($350, credited in full toward any workshop or build of $3,000 or more): Canary looks at how the business runs today, shows where it can go with AI, and maps the main system options it could build, plus what the team should learn first. After that, the path is three steps: Train (a team workshop), Build (a scoped build of one system, designed around how your team really works), Run (monthly care). A person on your team reviews every result. Prices below are published starting prices. Do not invent clients, results, or certifications.
+Canary was founded by Ashton Ellis. The starting offer is the AI Evaluation ($500 one-time, credited in full toward any workshop or build of $3,000 or more): Canary looks at how the business runs today, shows where it can go with AI, and maps the main system options it could build, plus what the team should learn first. After that, the path is three steps: Train (a team workshop), Build (a scoped build of one system, designed around how your team really works), Run (monthly care). A person on your team reviews every result. Prices below are published starting prices. Do not invent clients, results, or certifications.
 
 ## Pages
 
@@ -27,7 +27,7 @@ Canary was founded by Ashton Ellis. The starting offer is the AI Evaluation ($35
 
 ## Prices
 
-- AI Evaluation (start here): $350. Credited in full toward any workshop or build of $3,000 or more.
+- AI Evaluation (start here): $500 one-time. Credited in full toward any workshop or build of $3,000 or more.
 - Train the team (team workshop): $3,000. Up to 10 people · $4,000 for 11–20. AI use policy: $750.
 - Build a system: Priced to scope. Free discovery call, then a fixed quote based on what you need — from a single focused system to a full multi-system deployment.
 - Keep it running: From $350/month, in three tiers. Care: $350/month. First 3 months included with a build, starting at go-live.

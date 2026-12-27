@@ -58,11 +58,11 @@ Monthly review of results and support for an agreed system, in three tiers: Care
 
 ## Start with the AI Evaluation. Then train, build, and run.
 
-Start here · AI Evaluation · $350
+Start here · AI Evaluation · $500 one-time
 
 ### AI Evaluation
 
-$350
+$500 one-time
 
 We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build.
 

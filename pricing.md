@@ -4,11 +4,11 @@ Services and prices
 
 Published starting prices. A fixed quote follows the scope.
 
-Start here · AI Evaluation · $350
+Start here · AI Evaluation · $500 one-time
 
 ### AI Evaluation
 
-$350
+$500 one-time
 
 We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build.
 
@@ -63,11 +63,11 @@ We learn from your team: your real tasks, examples, documents and data, shared t
 
 ### Where should I start?
 
-Bring one specific problem. The first discovery call is free. A clear engagement can be quoted after that call. Start with the $350 AI Evaluation: we look at how your business runs today, show where AI can help, and map the main system options we could build for you. The fee is credited in full toward any workshop or build of $3,000 or more.
+Bring one specific problem. The first discovery call is free. A clear engagement can be quoted after that call. Start with the $500 one-time AI Evaluation: we look at how your business runs today, show where AI can help, and map the main system options we could build for you. The fee is credited in full toward any workshop or build of $3,000 or more.
 
 ### Do I need the AI Evaluation first?
 
-No. A clear engagement can move from the free call to a fixed quote. The AI Evaluation is the recommended first step when you want the full picture before a workshop or build. The $350 fee is credited in full toward any workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
+No. A clear engagement can move from the free call to a fixed quote. The AI Evaluation is the recommended first step when you want the full picture before a workshop or build. The $500 one-time fee is credited in full toward any workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
 
 ### Do I need to be technical?
 
@@ -109,7 +109,7 @@ A fuller operating rhythm. A monthly operating engagement when the system needs 
 
 Remote · 90 minutes. A short remote session for a smaller team that wants a practical start on one real task.
 
-### AI Evaluation, $350
+### AI Evaluation, $500 one-time
 
 Start here. Credited in full toward any workshop or build of $3,000 or more. We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build. The fee does not apply to software, usage, or monthly support.
 

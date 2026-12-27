@@ -397,3 +397,4 @@ section{position:relative}
  .eval-side{border-left:0;border-top:1px solid var(--line);padding:24px 22px 26px}
  .eval-side .btn{align-self:stretch;justify-content:center}
 }
+.eval-amt .eval-per{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-left:10px;white-space:nowrap;vertical-align:baseline}

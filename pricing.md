@@ -1,10 +1,22 @@
 Services and prices
 
-# Start with the workshop. Then build. Then run.
+# Start with the evaluation. Then train, build, and run.
 
 Published starting prices. A fixed quote follows the scope.
 
-T.01 · Train · Start here
+Start here · AI Evaluation · $350
+
+### AI Evaluation
+
+$350
+
+We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build.
+
+Credited in full toward any workshop or build of $3,000 or more.
+
+Then: 01 Train → 02 Build → 03 Run
+
+T.01 · Train
 
 ### Train the team
 
@@ -39,7 +51,7 @@ From $350/month
   - Canary Operator, $3,000–4,000/month: A hands-on retainer with a dedicated point of contact and regular working sessions, for teams that want ongoing Canary involvement.
 - Options: Software and usage are separate.
 
-Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · AI Review, $500 (credited toward a workshop or build of $3,000 or more) · Manufacturer training, $10,000–12,000.
+Also available: AI Quick-Start, about $1,200 (remote · 90 minutes) · Manufacturer training, $10,000–12,000.
 
 Software subscriptions and usage are billed separately.
 
@@ -51,11 +63,11 @@ We learn from your team: your real tasks, examples, documents and data, shared t
 
 ### Where should I start?
 
-Bring one specific problem. The first discovery call is free. A clear engagement can be quoted after that call. The $500 AI Review is for a written diagnosis when you want a plan before a build.
+Bring one specific problem. The first discovery call is free. A clear engagement can be quoted after that call. Start with the $350 AI Evaluation: we look at how your business runs today, show where AI can help, and map the main system options we could build for you. The fee is credited in full toward any workshop or build of $3,000 or more.
 
-### Do I need the $500 review first?
+### Do I need the AI Evaluation first?
 
-No. A clear engagement can move from the free call to a fixed quote. The review fee is credited toward a workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
+No. A clear engagement can move from the free call to a fixed quote. The AI Evaluation is the recommended first step when you want the full picture before a workshop or build. The $350 fee is credited in full toward any workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
 
 ### Do I need to be technical?
 
@@ -97,9 +109,9 @@ A fuller operating rhythm. A monthly operating engagement when the system needs 
 
 Remote · 90 minutes. A short remote session for a smaller team that wants a practical start on one real task.
 
-### AI Review, $500
+### AI Evaluation, $350
 
-Credited toward a workshop or build of $3,000 or more. A written diagnosis and plan when the problem needs more than the free call. The fee is credited toward one workshop or build of $3,000 or more. It does not apply to software, usage, or monthly support.
+Start here. Credited in full toward any workshop or build of $3,000 or more. We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build. The fee does not apply to software, usage, or monthly support.
 
 ### PWQ Manufacturer Training Program, $10,000–12,000
 

@@ -6,7 +6,17 @@ A workshop on your team's real work. Then Canary learns how that work runs and b
 
 ## Train. Build. Run. Built around how your business works.
 
-Start here
+Start here · AI Evaluation · $350
+
+### AI Evaluation
+
+$350
+
+We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build.
+
+Credited in full toward any workshop or build of $3,000 or more.
+
+Then: 01 Train → 02 Build → 03 Run
 
 ### Train
 

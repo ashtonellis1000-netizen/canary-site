@@ -1,6 +1,6 @@
 Services · How it works
 
-# Train first. Then build. Then run.
+# Start with the evaluation. Then train, build, and run.
 
 Canary learns how your business runs from your team's real tasks, examples and materials, then builds around that. The proposal names who builds, reviews, and supports the work.
 
@@ -14,7 +14,7 @@ Canary learns how your business runs from your team's real tasks, examples and m
 
 Fix one stuck process first.
 
-We map how a recurring task is done today, then build the connected system with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds are priced to scope after a free discovery call — from a single focused system to a full multi-system deployment.
+We map how a recurring task is done today, then build the connected system with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds are priced to scope — from a single focused system to a full multi-system deployment.
 
 02 · Work layer
 
@@ -56,7 +56,19 @@ Keep it running.
 
 Monthly review of results and support for an agreed system, in three tiers: Care at $350/month (first 3 months included with a build), Operate at $1,000/month, and Canary Operator at $3,000–4,000/month.
 
-## Train. Build. Run. The workshop is the front door.
+## Start with the AI Evaluation. Then train, build, and run.
+
+Start here · AI Evaluation · $350
+
+### AI Evaluation
+
+$350
+
+We look at how your business runs today: your current systems, tools, team habits, and how ready you are for AI. Then we show where your business can go with AI and where the real gains are, and map the main system options Canary could build for you, plus what your team should learn first. You get clear priorities and fixed quotes, so you know what makes sense before you spend on a workshop or build.
+
+Credited in full toward any workshop or build of $3,000 or more.
+
+Then: 01 Train → 02 Build → 03 Run
 
 S.01 · Train · $3,000
 

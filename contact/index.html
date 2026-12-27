@@ -31,7 +31,7 @@
 <div class="field"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
 <div class="field"><label for="ph">Phone (optional)</label><input id="ph" name="phone" type="tel" autocomplete="tel"></div>
 <div class="field"><label for="b">Business name (optional)</label><input id="b" name="business" autocomplete="organization"></div>
-<div class="field"><label for="s">Service to discuss</label><select id="s" name="service"><option value="train">Train the team</option><option value="build">Build a system</option><option value="run">Keep it running</option><option value="">Not sure yet</option></select></div>
+<div class="field"><label for="s">Service to discuss</label><select id="s" name="service"><option value="" selected>Choose a service</option><option value="evaluation">AI Evaluation</option><option value="train">Train the team</option><option value="build">Build a system</option><option value="run">Keep it running</option><option value="unsure">Not sure yet</option></select></div>
 <div class="field full"><label for="p">The problem to solve</label><textarea id="p" name="problem" rows="4" placeholder="What keeps getting repeated?"></textarea></div>
 <div class="formnote"><span class="label">Goes straight to Ashton at Canary</span><button class="btn" type="submit">Send brief <span class="arr">→</span></button></div>
 <p class="notice" role="status" aria-live="polite" style="grid-column:1/-1"></p>
@@ -50,7 +50,7 @@ function show(t){n.textContent=t;n.classList.add('on')}
 f.addEventListener('submit',function(e){e.preventDefault();
 if(!f.checkValidity()){f.reportValidity();return}
 var d=new FormData(f),o={};d.forEach(function(v,k){o[k]=v});
-var sel=f.querySelector('#s');if(sel)o.service=sel.options[sel.selectedIndex].text;
+var sel=f.querySelector('#s');if(sel)o.service=sel.value?sel.options[sel.selectedIndex].text:'Not specified';
 b.disabled=true;show('Sending…');
 fetch('https://formsubmit.co/ajax/ashton@canaryfirm.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(o)})
 .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})})

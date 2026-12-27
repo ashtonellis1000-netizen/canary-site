@@ -1,4 +1,4 @@
-/* "Try with ChatGPT" / "Try with Grok" buttons in the homepage hero.
+/* "Try with ChatGPT" / "Try with Grok" buttons near the end of the homepage.
 
    TO CHANGE THE STARTER MESSAGE
    1. Edit PROMPT below. With JavaScript on, that is all the page needs.

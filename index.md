@@ -18,7 +18,7 @@ Price: $3,000 · $4,000 for 11–20
 
 We learn how one task really runs, from your team's real work and materials, then build the system around it. A person on your team reviews the result.
 
-Price: From $3,000 · fixed quote
+Price: $8,000–20,000 · fixed quote
 
 ### Run
 

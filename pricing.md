@@ -19,11 +19,11 @@ T.02 · Build
 
 ### Build a system
 
-From $3,000
+$8,000–20,000
 
 - Who it’s for: A task that needs a fixed quote.
 - What you get: Canary learns how the work really gets done from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected tasks, custom logic, or a broader system.
-- Price: From $3,000. Free discovery call, then a fixed quote after scoping.
+- Price: $8,000–20,000. Free discovery call, then a fixed quote after scoping.
 - Options: Software subscriptions and usage are billed separately.
 
 T.03 · Run · Three tiers
@@ -77,7 +77,7 @@ For healthcare practices, Canary starts with work that keeps patient data out of
 
 Up to 10 people · $4,000 for 11–20. A team workshop with a published price. Add an AI use policy for $750 when the team needs written rules for how AI is used.
 
-### Build a system, From $3,000
+### Build a system, $8,000–20,000
 
 Scoped project fee. Connected tasks, custom logic, or a broader system. The agreed scope determines the fixed quote.
 

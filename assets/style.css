@@ -359,3 +359,17 @@ section{position:relative}
 .head .btn,.head-cta,.brand{flex:none}.head .btn{white-space:nowrap}
 @media (min-width:901px) and (max-width:1140px){.nav{gap:20px}.head-cta{gap:10px}}
 @media (max-width:359px){.head .sc-link{padding:0 8px;letter-spacing:.08em}.head-cta{margin-right:12px}}
+
+/* Canary — header Self-Check pill: hidden once the visitor has clicked it.
+   Staged for approval (Reese · Canary Brand & Web, 2026-12-24). Not deployed.
+   Append to assets/style.css (then bump ?v=7 -> ?v=8 on pages that use it).
+
+   Scoped to the site header (.head) only, so the footer "Team time self-check"
+   link and any body links to /self-check/ stay visible.
+   The pill lives in .head-cta, outside the mobile MENU drawer (.nav), and stays
+   visible beside MENU on phones, so this one rule covers desktop and mobile. */
+.self-check-visited .head a.sc-link,
+.self-check-visited .head a[data-nav-self-check],
+.self-check-visited header a.sc-link {
+  display: none !important;
+}

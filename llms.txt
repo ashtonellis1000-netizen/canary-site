@@ -1,6 +1,6 @@
 # Canary
 
-> Canary trains your team on its real work, then learns how that work runs and builds the system around it. Workshops from $3,000. Builds from $3,000. Care $350 a month. Free discovery call.
+> We educate your employees for today and for tomorrow. Canary trains your team on its real work, then learns how that work runs and builds the system around it. Workshops from $3,000. Builds from $3,000. Care $350 a month. Free discovery call.
 
 Canary was founded by Ashton Ellis. The path is three steps: Train (a team workshop), Build (a scoped build of one system, designed around how your team really works), Run (monthly care). A person on your team reviews every result. Prices below are published starting prices. Do not invent clients, results, or certifications.
 
@@ -9,13 +9,14 @@ Canary was founded by Ashton Ellis. The path is three steps: Train (a team works
 - [Train · Build · Run](/index.md): Canary trains your team on its real work, then learns how that work runs and builds the system around it. Workshops from $3,000.
 - [Services · How it works](/services.md): Train the team, build the system around how it works, keep it running.
 - [Services and prices](/pricing.md): Published starting prices. Team workshop $3,000. Builds from $3,000. Care $350 a month.
+- [Self-check · Free AI readiness test](/self-check.md): A free self-check for business owners. 8 questions about where team time goes, how the team uses AI, and whether the work runs the same way. One of three results: mostly under control, ready for team training, or ready for a focused system build. Answers stay in the browser. No email needed. Not a formal audit. Take it at https://canaryfirm.com/self-check/
 - [About Canary](/about.md): Canary is founded by Ashton Ellis. Train the team, build the system with them, keep it running.
 - [Insights](/insights.md): Notes on problems, rules, and one follow-up example.
 - [Insights · N.01 · Getting started](/insights/start-with-the-problem.md): Turn a recurring headache into a focused problem you can investigate, scope and test.
 - [Insights · N.02 · Systems explained](/insights/does-it-need-ai.md): The difference between moving information and interpreting it.
 - [Insights · N.03 · Task examples](/insights/inquiry-to-next-step.md): What a lead follow-up system does—and where the person comes in.
-- [Insights · N.04 · AI training](/insights/canary-ai-team-workshop.md): Practical AI training for Baltimore and Towson businesses: a tailored three-hour team workshop, briefing and written readiness summary, $3,000 for up to 10 people.
-- [Insights · N.05 · AI training](/insights/openai-small-business-ai-workshops.md): What OpenAI’s investment in hands-on training can teach Baltimore and Towson teams about choosing a task worth practicing.
+- [Insights · N.04 · AI training](/insights/canary-ai-team-workshop.md): Practical AI training for small and midsize businesses: a tailored three-hour team workshop, briefing and written readiness summary, $3,000 for up to 10 people.
+- [Insights · N.05 · AI training](/insights/openai-small-business-ai-workshops.md): What OpenAI’s investment in hands-on training can teach small and midsize teams about choosing a task worth practicing.
 - [Insights · N.06 · Field guide](/insights/agency-campaign-brief-handoff.md): Download an editable campaign brief template and use a six-field prompt to turn sales notes into a brief your design and video teams can review.
 - [Insights · N.07 · Build notes](/insights/building-an-ai-assistant-for-agency-inquiries.md): How I connected a digital contact card to a sales team’s call list, so a prospect could ask for a follow-up while the conversation was fresh.
 - [Insights · N.08 · Interview](/insights/how-a-reseller-checks-ai-generated-quotes.md): Inside the steps between a partner’s price list and the quote a salesperson approves.
@@ -32,7 +33,7 @@ Canary was founded by Ashton Ellis. The path is three steps: Train (a team works
 - Operate: $1,000/month. Canary Operator: $3,000–4,000/month, a hands-on retainer.
 - AI Quick-Start: About $1,200. Remote · 90 minutes.
 - AI Review: $500. Credited toward a workshop or build of $3,000 or more.
-- Manufacturer training (PWQ Manufacturer Training Program): $10,000–12,000. Maryland manufacturers may qualify. Eligibility is decided by Maryland Commerce and reimbursement is not guaranteed.
+- Manufacturer training (PWQ Manufacturer Training Program): $10,000–12,000. Eligible manufacturers may qualify. Eligibility is decided by the program and reimbursement is not guaranteed.
 
 Software subscriptions and usage are billed separately.
 

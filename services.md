@@ -14,7 +14,7 @@ Canary learns how your business runs from your team's real tasks, examples and m
 
 Fix one stuck process first.
 
-We map how a recurring task is done today, then build the connected system with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds $8,000–20,000.
+We map how a recurring task is done today, then build the connected system with your team, in the software you already use. It starts with a free discovery call, and a fixed quote follows the scope. Builds are priced to scope after a free discovery call — from a single focused system to a full multi-system deployment.
 
 02 · Work layer
 
@@ -67,12 +67,12 @@ S.01 · Train · $3,000
 - Who it’s for: A team practicing on work it already does.
 - [See full pricing](/pricing.md)
 
-S.02 · Build · $8,000–20,000
+S.02 · Build · Priced to scope
 
 ### Build a system
 
 - What you get: Canary learns how the work really gets done from your team's real tasks, examples and materials, then designs and builds it with your team's reviews. Connected tasks, custom logic, or a broader system. Free discovery call, then a fixed quote after scoping.
-- Starting at: $8,000–20,000
+- Pricing: Priced to scope
 - Who it’s for: A task that needs a fixed quote.
 - [See full pricing](/pricing.md)
 

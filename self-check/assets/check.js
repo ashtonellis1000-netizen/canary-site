@@ -1,6 +1,8 @@
 /* Canary self-check.
    Answers live only in the `answers` object below, in memory.
-   No storage, no cookies, no URL params, no network requests. */
+   No storage, no cookies, no URL params.
+   One network request, and only if the visitor submits the optional email form
+   on the result screen (see "Optional email" below). */
 (function () {
   'use strict';
 
@@ -314,6 +316,18 @@
     '<p>Not using AI never counts as lost time. Your last answer only changes the wording. The cutoffs are our judgment, not a tested standard.</p>' +
     '</div></details>';
 
+  var CAPTURE = '<section class="capture" aria-labelledby="capture-title">' +
+    '<h3 id="capture-title">Want to talk about this result?</h3>' +
+    '<p class="capture-text" id="capture-text">Optional. Your email, your result and your 8 answers go to Ashton at Canary, who will reply by email. Nothing is sent unless you press the button.</p>' +
+    '<form class="capture-form" id="capture-form">' +
+    '<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="honey">' +
+    '<div class="field"><label for="capture-email">Email</label>' +
+    '<input id="capture-email" name="email" type="email" autocomplete="email" maxlength="254" required ' +
+    'pattern="[^@\\s]+@[^@\\s]+\\.[^@\\s]+" title="Enter a full email address, like name@example.com" aria-describedby="capture-text"></div>' +
+    '<button type="submit" class="btn">Send my result <span class="arr" aria-hidden="true">&rarr;</span></button>' +
+    '</form>' +
+    '<p class="notice" role="status" aria-live="polite" tabindex="-1"></p></section>';
+
   function renderResult() {
     current = Q.length;
     var a = answers, c = COPY[classify(a)](a);
@@ -348,6 +362,8 @@
       h += '<p class="closing">' + esc(c.closing) + '</p>';
     }
 
+    h += CAPTURE;
+
     h += '<div class="actions">' +
       '<button type="button" class="btn ghost" id="b-answers">Change my answers</button>' +
       '<button type="button" class="btn ghost" id="b-restart">Start over</button></div>' +
@@ -364,6 +380,74 @@
     if (!b) return;
     if (b.id === 'b-answers') renderQuestion(0); // answers stay selected
     else if (b.id === 'b-restart') { reset(); goIntro(); }
+  });
+
+  // ---------- Optional email ----------
+  // Same FormSubmit inbox, fields and messages as the contact form (contact/index.html).
+  // The page's Content-Security-Policy allows this one address. If it changes, change connect-src too.
+  // The form is part of the result markup, so changing answers or starting over clears it.
+  var SEND_URL = 'https://formsubmit.co/ajax/ashton@canaryfirm.com';
+  var SEND_TIMEOUT = 20000; // ms
+
+  function payload(a, email) {
+    var c = COPY[classify(a)](a);
+    var o = {
+      _subject: 'New self-check lead from canaryfirm.com',
+      _template: 'table',
+      _captcha: 'false',
+      _honey: '',
+      email: email,
+      result: c.verdict,
+      result_headline: c.title
+    };
+    Q.forEach(function (q, k) { o['answer_' + (k + 1)] = q.title + ' ' + q.options[a[q.id]]; });
+    return o;
+  }
+
+  rScreen.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f.id !== 'capture-form') return;
+    e.preventDefault();
+    if (f.getAttribute('aria-busy') === 'true') return; // one request at a time
+    if (!f.checkValidity()) { f.reportValidity(); return; }
+
+    var notice = f.parentNode.querySelector('.notice'), send = f.querySelector('button[type=submit]');
+    function say(t) { notice.textContent = t; notice.classList.add('on'); }
+    function fail(what) {
+      say('Sorry, ' + what + '. Please email ashton@canaryfirm.com directly and we will pick it up from there.');
+    }
+    // FormSubmit drops anything with the honeypot filled, so never tell the visitor it was sent.
+    if (f.elements._honey.value) { fail('that did not send'); return; }
+
+    f.setAttribute('aria-busy', 'true');
+    send.setAttribute('aria-disabled', 'true');
+    f.elements.email.readOnly = true; // the address on screen stays the one being sent
+    say('Sending…');
+    var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, SEND_TIMEOUT);
+    fetch(SEND_URL, {
+      method: 'POST',
+      signal: stop.signal,
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      // This page sends no referrer by default, and FormSubmit rejects requests without one.
+      // This sends the site address only (https://canaryfirm.com/), as the contact form does.
+      referrerPolicy: 'strict-origin-when-cross-origin',
+      body: JSON.stringify(payload(answers, f.elements.email.value.trim()))
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok || String(x.j.success) !== 'true') { fail('that did not send'); return; }
+        f.hidden = f.previousElementSibling.hidden = true; // form and its intro text
+        say('Thanks. Your result was sent, and Ashton will reply by email.');
+        notice.focus({ preventScroll: true });
+      })
+      // No usable reply (offline, blocked, timed out): it may or may not have arrived.
+      .catch(function () { fail('we could not confirm that was sent'); })
+      .then(function () {
+        clearTimeout(timer);
+        f.removeAttribute('aria-busy');
+        send.removeAttribute('aria-disabled');
+        f.elements.email.readOnly = false;
+      });
   });
 
   // ---------- Intro ----------

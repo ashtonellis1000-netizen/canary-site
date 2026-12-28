@@ -154,11 +154,24 @@ body.sc-page:before{content:"";position:fixed;inset:0;pointer-events:none;z-inde
 .sc .closing a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .sc .gone{margin-top:20px;color:var(--mute);font-size:15px}
 
+/* optional email, after the result */
+.sc .capture{border:1px solid var(--line);border-radius:2px;padding:clamp(24px,4vw,40px);margin-bottom:clamp(36px,5vw,56px)}
+.sc .capture h3{font-size:clamp(24px,2.4vw,32px);line-height:1.1;letter-spacing:-.03em;margin:0 0 14px}
+.sc .capture-text{color:var(--mute);font-size:17px;line-height:1.5;max-width:60ch}
+.sc .capture-form{position:relative;display:flex;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-top:12px}
+.sc .capture .field{flex:1 1 280px;min-width:0}
+.sc .capture .field label{color:var(--mute)}
+.sc .capture .field input{width:100%}
+.sc .capture .honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sc .capture .btn[aria-disabled=true]{opacity:.38;cursor:not-allowed}
+.sc .capture .notice{margin-top:22px;color:var(--ink);line-height:1.6;overflow-wrap:anywhere}
+
 .sc .noscript{padding:20px 0;color:var(--ink)}
 
 @media (max-width:480px){
   .sc .qnav .btn{padding:0 16px}
   .sc .try-row .btn{width:100%}
+  .sc .capture-form .btn{width:100%}
 }
 @media (forced-colors:active){
   .sc .opt input:checked + .opt-box{outline:3px solid Highlight}

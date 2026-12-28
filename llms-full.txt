@@ -1097,7 +1097,7 @@ We educate your employees for today and for tomorrow. This free AI readiness sel
 
 Take the self-check: https://canaryfirm.com/self-check/
 
-Your answers stay in your browser. Nothing is saved or sent. No email needed.
+No email needed. Your answers stay in your browser unless you choose to share your email.
 
 ## The 8 questions
 
@@ -1210,11 +1210,11 @@ No. “We don’t yet” is one of the answers, and not using AI never counts as
 
 ### Are my answers saved or sent anywhere?
 
-No. When you use the self-check on this page, your answers stay in your browser and nothing is saved or sent. No email is needed. The result disappears when you close the page. If you choose the ChatGPT or Grok version instead, what you type goes to that AI provider.
+Not unless you choose to share your email. When you use the self-check on this page, your answers stay in your browser, and no email is needed to see your result. If you choose to leave your email with your result, your email, result and answers go to Canary through FormSubmit, the service that delivers our forms, so Ashton can reply. The result disappears from the page when you close it. If you choose the ChatGPT or Grok version instead, what you type goes to that AI provider.
 
 ### What happens after the self-check?
 
-That is up to you. Canary does not receive your answers, so nobody follows up. You can try the first steps with your team on your own. If you want help, the first discovery call is free, and you can bring a screenshot of your result to talk through where to start.
+That is up to you. Unless you choose to share your email, Canary does not receive your answers, so nobody follows up. You can try the first steps with your team on your own. If you want help, the first discovery call is free, and you can bring a screenshot of your result to talk through where to start.
 
 ---
 

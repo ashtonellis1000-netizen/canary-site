@@ -9,7 +9,7 @@ Canary was founded by Ashton Ellis. The starting offer is the AI Evaluation ($50
 - [Train · Build · Run](/index.md): Canary trains your team on its real work, then learns how that work runs and builds the system around it. Workshops from $3,000.
 - [Services · How it works](/services.md): Train the team, build the system around how it works, keep it running.
 - [Services and prices](/pricing.md): Published starting prices. Team workshop $3,000. Builds priced to scope. Care $350 a month.
-- [Self-check · Free AI readiness test](/self-check.md): A free self-check for business owners. 8 questions about where team time goes, how the team uses AI, and whether the work runs the same way. One of three results: mostly under control, ready for team training, or ready for a focused system build. Answers stay in the browser. No email needed. Not a formal audit. Take it at https://canaryfirm.com/self-check/
+- [Self-check · Free AI readiness test](/self-check.md): A free self-check for business owners. 8 questions about where team time goes, how the team uses AI, and whether the work runs the same way. One of three results: mostly under control, ready for team training, or ready for a focused system build. No email needed. Answers stay in the browser unless you choose to share your email. Not a formal audit. Take it at https://canaryfirm.com/self-check/
 - [About Canary](/about.md): Canary is founded by Ashton Ellis. Train the team, build the system with them, keep it running.
 - [Insights](/insights.md): Notes on problems, rules, and one follow-up example.
 - [Insights · N.01 · Getting started](/insights/start-with-the-problem.md): Turn a recurring headache into a focused problem you can investigate, scope and test.
